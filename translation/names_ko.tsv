@@ -1,0 +1,981 @@
+id	files	ja	ko
+0	/demo/data01.dat;/demo/data02.dat;/demo/data03.dat;/demo/data04.dat;/demo/data06.dat;/demo/data07.dat;/demo/data08.dat;/map/d7map001.mpx;/map/d7map002.mpx;/map/d7map004.mpx;/map/d7map005.mpx;/map/d7map006.mpx;/map/d7map007.mpx;/map/d7map008.mpx;/map/d7map009.mpx;/map/d7map010.mpx;/map/d7map011.mpx;/map/d7map012.mpx;/map/d7map013.mpx;/map/d7map014.mpx;/map/d7map015.mpx;/map/d7map016.mpx;/map/d7map021.mpx;/map/d7map023.mpx;/map/d7map024.mpx;/map/d7map025.mpx;/map/d7map027.mpx;/map/d7map031.mpx;/map/d7map034.mpx;/map/d7map037.mpx;/map/d7map038.mpx;/map/d7map040.mpx;/map/d7map041.mpx;/map/d7map046.mpx;/map/d7map047.mpx;/map/d7map048.mpx;/map/d7map050.mpx;/map/d7map051.mpx;/map/d7map052.mpx;/map/d7map053.mpx;/map/d7map054.mpx;/map/d7map056.mpx;/map/d7map057.mpx;/map/d7map058.mpx;/map/d7map059.mpx;/map/d7map060.mpx;/map/d7map092.mpx;/map/d7map097.mpx;/map/d7map101.mpx;/map/d7map103.mpx;/map/d7map112.mpx	Ｂｌｕｅ	Blue
+1	/demo/data01.dat;/demo/data02.dat;/demo/data03.dat;/demo/data04.dat;/demo/data06.dat;/demo/data07.dat;/demo/data08.dat;/map/d7map001.mpx;/map/d7map002.mpx;/map/d7map004.mpx;/map/d7map005.mpx;/map/d7map006.mpx;/map/d7map007.mpx;/map/d7map008.mpx;/map/d7map009.mpx;/map/d7map010.mpx;/map/d7map011.mpx;/map/d7map012.mpx;/map/d7map013.mpx;/map/d7map014.mpx;/map/d7map015.mpx;/map/d7map016.mpx;/map/d7map021.mpx;/map/d7map023.mpx;/map/d7map024.mpx;/map/d7map025.mpx;/map/d7map027.mpx;/map/d7map031.mpx;/map/d7map034.mpx;/map/d7map037.mpx;/map/d7map038.mpx;/map/d7map040.mpx;/map/d7map041.mpx;/map/d7map046.mpx;/map/d7map047.mpx;/map/d7map048.mpx;/map/d7map051.mpx;/map/d7map052.mpx;/map/d7map053.mpx;/map/d7map054.mpx;/map/d7map056.mpx;/map/d7map057.mpx;/map/d7map058.mpx;/map/d7map059.mpx;/map/d7map060.mpx;/map/d7map092.mpx;/map/d7map097.mpx;/map/d7map101.mpx;/map/d7map103.mpx;/map/d7map112.mpx	Ｒｅｄ	Red
+6	/map/d7map003.mpx	中華連合	중화연합
+7	/map/d7map003.mpx	板前同盟	요리사 동맹
+10	/demo/data02.dat;/demo/data04.dat;/demo/data07.dat;/demo/data08.dat;/map/d7map004.mpx;/map/d7map005.mpx;/map/d7map006.mpx;/map/d7map012.mpx;/map/d7map013.mpx;/map/d7map014.mpx;/map/d7map015.mpx;/map/d7map016.mpx;/map/d7map024.mpx;/map/d7map025.mpx;/map/d7map027.mpx;/map/d7map031.mpx;/map/d7map037.mpx;/map/d7map038.mpx;/map/d7map040.mpx;/map/d7map041.mpx;/map/d7map046.mpx;/map/d7map047.mpx;/map/d7map048.mpx;/map/d7map050.mpx;/map/d7map051.mpx;/map/d7map053.mpx;/map/d7map054.mpx;/map/d7map056.mpx;/map/d7map057.mpx;/map/d7map058.mpx;/map/d7map059.mpx;/map/d7map060.mpx;/map/d7map092.mpx;/map/d7map097.mpx;/map/d7map103.mpx	Ｇｒｅｅｎ	Green
+13	/demo/data04.dat;/demo/data07.dat;/demo/data08.dat;/map/d7map005.mpx;/map/d7map006.mpx;/map/d7map016.mpx;/map/d7map023.mpx;/map/d7map025.mpx;/map/d7map027.mpx;/map/d7map031.mpx;/map/d7map037.mpx;/map/d7map046.mpx;/map/d7map047.mpx;/map/d7map048.mpx;/map/d7map050.mpx;/map/d7map051.mpx;/map/d7map052.mpx;/map/d7map054.mpx;/map/d7map056.mpx;/map/d7map057.mpx;/map/d7map058.mpx;/map/d7map060.mpx;/map/d7map092.mpx;/map/d7map103.mpx	Ｙｅｌｌｏｗ	Yellow
+16	/map/d7map006.mpx	三角島の戦い	삼각섬 전투
+19	/map/d7map007.mpx	激闘！！メガネ島	격투!! 안경섬
+24	/map/d7map009.mpx	密林と砂丘	밀림과 사구
+29	/map/d7map011.mpx	カリバリィ諸島	칼리바리 제도
+40	/map/d7map016.mpx	冬戦争	겨울 전쟁
+43	/map/d7map017.mpx;/map/d7map026.mpx;/map/d7map035.mpx;/map/d7map036.mpx	青陣営	청 진영
+44	/map/d7map017.mpx;/map/d7map026.mpx;/map/d7map035.mpx;/map/d7map036.mpx	赤陣営	적 진영
+45	/map/d7map017.mpx;/map/d7map026.mpx;/map/d7map035.mpx;/map/d7map036.mpx	緑陣営	녹 진영
+46	/map/d7map017.mpx;/map/d7map026.mpx;/map/d7map035.mpx;/map/d7map036.mpx	黄陣営	황 진영
+47	/map/d7map017.mpx	航空戦略	항공 전략
+50	/demo/data05.dat;/map/d7map018.mpx;/map/d7map061.mpx	ＢＬＵＥ	BLUE
+51	/demo/data05.dat;/map/d7map018.mpx;/map/d7map061.mpx	ＲＥＤ	RED
+52	/map/d7map018.mpx;/map/d7map115.mpx;/scenario/02-01.mpx	ＧＲＥＥＮ	GREEN
+53	/map/d7map018.mpx;/map/d7map115.mpx;/map/d7map119.mpx;/map/d7map120.mpx;/map/d7map123.mpx;/map/d7map124.mpx;/map/d7map125.mpx;/map/d7map126.mpx;/map/d7map129.mpx;/scenario/02-01.mpx;/scenario/03-02.mpx;/scenario/03-03.mpx;/scenario/04-01.mpx;/scenario/04-02.mpx;/scenario/04-03.mpx;/scenario/04-04a.mpx;/scenario/04-06.mpx	ＹＥＬＬＯＷ	YELLOW
+54	/map/d7map018.mpx	マダガスカルの反旗	마다가스카르의 반기
+57	/map/d7map019.mpx	織田軍	오다군
+58	/map/d7map019.mpx	一向衆	잇코슈
+59	/map/d7map019.mpx	能登送りrevenge	노토 유배 revenge
+62	/map/d7map020.mpx	ＪＰＮ′	JPN'
+63	/map/d7map020.mpx	仮想敵国　　　　	가상적국
+66	/map/d7map021.mpx	山岳陣地を突破せよ	산악 진지를 돌파하라
+69	/map/d7map022.mpx	人民解放軍	인민해방군
+70	/map/d7map022.mpx	哈爾浜軍	하얼빈군
+71	/map/d7map022.mpx	シベリア共和国軍	시베리아 공화국군
+72	/map/d7map022.mpx	征露匪賊	정로비적
+77	/map/d7map024.mpx	カレイドスコープ	칼레이도스코프
+84	/map/d7map027.mpx	神の爪痕	신의 손톱자국
+87	/map/d7map028.mpx;/map/d7map029.mpx;/map/d7map030.mpx;/map/d7map087.mpx	アメリカ	미국
+88	/map/d7map028.mpx;/map/d7map029.mpx	インドネシア	인도네시아
+89	/map/d7map028.mpx;/map/d7map029.mpx;/map/d7map030.mpx;/map/d7map123.mpx;/map/d7map124.mpx;/map/d7map125.mpx;/map/d7map126.mpx;/map/d7map127.mpx;/map/d7map128.mpx;/map/d7map129.mpx;/map/d7map130.mpx;/scenario/04-01.mpx;/scenario/04-02.mpx;/scenario/04-03.mpx;/scenario/04-04a.mpx;/scenario/04-04b.mpx;/scenario/04-05.mpx;/scenario/04-06.mpx;/scenario/04-07.mpx	イギリス	영국
+90	/map/d7map028.mpx	密林のカリマンタン	밀림의 칼리만탄
+93	/map/d7map029.mpx	スマトラの虎	수마트라의 호랑이
+96	/map/d7map030.mpx	ベトナム	베트남
+97	/map/d7map030.mpx	全てはタイランドに注ぐ	모든 것은 타일랜드로
+102	/map/d7map032.mpx	ヘロンヤン大王国	헤론얀 대왕국
+103	/map/d7map032.mpx	ボクラットン公国	보크랏톤 공국
+104	/map/d7map032.mpx	ベンデルット朝廷	벤데루트 조정
+107	/map/d7map033.mpx	ローマ陣営	로마 진영
+108	/map/d7map033.mpx	ザグレブ陣営	자그레브 진영
+109	/map/d7map033.mpx	パレルモ陣営	팔레르모 진영
+112	/map/d7map034.mpx	Ｇｒｅｅｄ	Greed
+113	/map/d7map034.mpx	三角関係	삼각관계
+116	/map/d7map035.mpx	オアシスを求めて	오아시스를 찾아서
+119	/map/d7map036.mpx	開戦！会戦！海戦！	개전! 회전! 해전!
+124	/map/d7map038.mpx	仮想戦記アメリカ大戦	가상전기 아메리카 대전
+127	/map/d7map039.mpx;/map/d7map104.mpx	Ｂｌｕｅ軍	Blue군
+128	/map/d7map039.mpx;/map/d7map104.mpx	Ｒｅｄ軍	Red군
+129	/map/d7map039.mpx	Ｙｅｌｌｏｗ軍	Yellow군
+132	/map/d7map040.mpx	中海争奪戦	중해 쟁탈전
+137	/map/d7map042.mpx	西方／南方方面軍	서방/남방 방면군
+138	/map/d7map042.mpx	ラガール連邦	라가르 연방
+139	/map/d7map042.mpx	セルディア共和国	세르디아 공화국
+142	/map/d7map043.mpx	森の王国	숲의 왕국
+143	/map/d7map043.mpx	風の王国	바람의 왕국
+144	/map/d7map043.mpx	山の王国	산의 왕국
+145	/map/d7map043.mpx	水の王国	물의 왕국
+146	/map/d7map043.mpx	四王国物語	네 왕국 이야기
+149	/map/d7map044.mpx	高昌	고창
+150	/map/d7map044.mpx	貴霜　　　　　　	귀상
+151	/map/d7map044.mpx	葱嶺　　　　　　	총령
+152	/map/d7map044.mpx	烏孫　　　　　　	오손
+155	/map/d7map045.mpx	魏	위
+156	/map/d7map045.mpx	呉	오
+157	/map/d7map045.mpx	蜀	촉
+158	/map/d7map045.mpx	乱世の奸雄	난세의 간웅
+165	/map/d7map048.mpx	インベーダー作戦	인베이더 작전
+168	/map/d7map049.mpx	青国	청국
+169	/map/d7map049.mpx	赤国	적국
+170	/map/d7map049.mpx	緑国	녹국
+171	/map/d7map049.mpx	黄国	황국
+174	/map/d7map050.mpx	Ｒｅｄ　	Red
+175	/map/d7map050.mpx	Ｎクローバー	N클로버
+178	/map/d7map051.mpx	デザートラビリンス	데저트 래버린스
+181	/map/d7map052.mpx	大国の狭間で	대국의 틈바구니에서
+186	/map/d7map054.mpx	大河の一滴	대하의 한 방울
+189	/map/d7map055.mpx	地球防衛軍	지구방위군
+190	/map/d7map055.mpx	惑星降下軍団	행성강하군단
+191	/map/d7map055.mpx	辺境侵略艦隊	변경침략함대
+192	/map/d7map055.mpx	ムーンアタック！	문 어택!
+195	/map/d7map056.mpx	ロールシャッハ	로르샤흐
+200	/map/d7map058.mpx	シー・ラビリンス	시 래버린스
+209	/map/d7map062.mpx;/scenario/sce01.mpx	新兵訓練	신병 훈련
+212	/map/d7map063.mpx;/scenario/sce02.mpx	ＢＬＵＥ軍駐留部隊	BLUE군 주둔부대
+213	/map/d7map063.mpx;/scenario/sce02.mpx	ＲＥＤ軍占領部隊	RED군 점령부대
+214	/map/d7map063.mpx;/scenario/sce02.mpx	敵拠点を制圧せよ	적 거점을 제압하라
+217	/map/d7map064.mpx;/scenario/sce03.mpx	ＢＬＵＥ軍兵器研究開発部隊	BLUE군 병기연구개발부대
+218	/map/d7map064.mpx;/scenario/sce03.mpx	謎の武装集団	정체불명의 무장집단
+219	/map/d7map064.mpx;/scenario/sce03.mpx	戦場への長い橋	전장으로 가는 긴 다리
+222	/map/d7map065.mpx;/scenario/sce04.mpx	彼方よりの敵を撃て	저편의 적을 쳐라
+225	/map/d7map066.mpx;/scenario/sce05.mpx	ＢＬＵＥ軍武装環境保護部隊	BLUE군 무장환경보호부대
+226	/map/d7map066.mpx;/scenario/sce05.mpx	ＲＥＤ軍楽園強奪部隊	RED군 낙원강탈부대
+227	/map/d7map066.mpx;/scenario/sce05.mpx	南国自衛隊	남국 자위대
+230	/map/d7map067.mpx;/scenario/sce06.mpx	潜水艦索敵部隊	잠수함 색적부대
+231	/map/d7map067.mpx;/scenario/sce06.mpx	石油王報復雪辱艦隊	석유왕 보복설욕함대
+232	/map/d7map067.mpx;/scenario/sce06.mpx	水面下の敵に挑め	수면 아래의 적에 맞서라
+235	/map/d7map068.mpx;/scenario/sce07.mpx	密林の要塞	밀림의 요새
+238	/map/d7map069.mpx;/scenario/sce08.mpx	ＢＬＵＥ軍封鎖艦隊	BLUE군 봉쇄함대
+239	/map/d7map069.mpx;/scenario/sce08.mpx	ＲＥＤ軍抵抗艦隊	RED군 저항함대
+240	/map/d7map069.mpx;/scenario/sce08.mpx	バーミリオン諸島攻略作戦	버밀리언 제도 공략작전
+243	/map/d7map070.mpx;/scenario/sce09.mpx	ＢＬＵＥ軍遊撃部隊	BLUE군 유격부대
+244	/map/d7map070.mpx;/scenario/sce09.mpx	ＲＥＤ軍支援勢力	RED군 지원세력
+245	/map/d7map070.mpx;/scenario/sce09.mpx	暖流と寒流	난류와 한류
+248	/map/d7map071.mpx;/scenario/sce10.mpx	ＢＬＵＥ軍国境防衛部隊	BLUE군 국경방위부대
+249	/map/d7map071.mpx;/scenario/sce10.mpx	ＲＥＤ軍国境防衛部隊	RED군 국경방위부대
+250	/map/d7map071.mpx;/scenario/sce10.mpx	国境紛争	국경 분쟁
+253	/map/d7map072.mpx;/scenario/sce11.mpx	ＢＬＵＥ軍軍事同盟派遣部隊	BLUE군 군사동맹파견부대
+254	/map/d7map072.mpx;/scenario/sce11.mpx	ＲＥＤ軍砂漠侵攻部隊	RED군 사막침공부대
+255	/map/d7map072.mpx;/scenario/sce11.mpx	ＹＥＬＬＯＷ軍砂漠防衛隊	YELLOW군 사막방위대
+256	/map/d7map072.mpx;/scenario/sce11.mpx	熱砂の攻防	열사의 공방
+259	/map/d7map073.mpx;/scenario/sce12.mpx	海の怪物	바다의 괴물
+262	/map/d7map074.mpx;/scenario/sce13.mpx	ＢＬＵＥ軍武装調査隊	BLUE군 무장조사대
+263	/map/d7map074.mpx;/scenario/sce13.mpx	ＲＥＤ軍秘密調査部隊	RED군 비밀조사부대
+264	/map/d7map074.mpx;/scenario/sce13.mpx	ラストバタリアン	라스트 배탈리언
+265	/map/d7map074.mpx;/scenario/sce13.mpx	ＹＥＬＬＯＷ軍武装調査隊	YELLOW군 무장조사대
+266	/map/d7map074.mpx;/scenario/sce13.mpx	ロストワールド	로스트 월드
+269	/map/d7map075.mpx;/scenario/sce14.mpx	大富豪私設軍	대부호 사설군
+270	/map/d7map075.mpx;/scenario/sce14.mpx	石油王私設軍	석유왕 사설군
+271	/map/d7map075.mpx;/scenario/sce14.mpx	大富豪と石油王	대부호와 석유왕
+274	/map/d7map076.mpx;/scenario/sce15.mpx	ＢＬＵＥ軍北方駐留部隊	BLUE군 북방주둔부대
+275	/map/d7map076.mpx;/scenario/sce15.mpx	ＲＥＤ軍北方守備隊	RED군 북방수비대
+276	/map/d7map076.mpx;/scenario/sce15.mpx	雪と砲弾	눈과 포탄
+279	/map/d7map077.mpx;/scenario/sce16.mpx	ＢＬＵＥ軍辺境守備隊	BLUE군 변경수비대
+280	/map/d7map077.mpx;/scenario/sce16.mpx	ＲＥＤ軍強襲部隊	RED군 강습부대
+281	/map/d7map077.mpx;/scenario/sce16.mpx	国連査察団	UN 사찰단
+282	/map/d7map077.mpx;/scenario/sce16.mpx	索敵に命をかけた男たち	색적에 목숨 건 사나이들
+285	/map/d7map078.mpx;/scenario/sce17.mpx	ＢＬＵＥ軍遭難救助隊	BLUE군 조난구조대
+286	/map/d7map078.mpx;/scenario/sce17.mpx	ＲＥＤ軍雪原追撃部隊	RED군 설원추격부대
+287	/map/d7map078.mpx;/scenario/sce17.mpx	氷河に消えた将校	빙하로 사라진 장교
+290	/map/d7map079.mpx;/scenario/sce18.mpx	ＢＬＵＥ軍奇襲攻撃部隊	BLUE군 기습공격부대
+291	/map/d7map079.mpx;/scenario/sce18.mpx	ＲＥＤ軍補給線護衛艦隊本部	RED군 보급선호위함대본부
+292	/map/d7map079.mpx;/scenario/sce18.mpx	補給物資中継基地	보급물자 중계기지
+293	/map/d7map079.mpx;/scenario/sce18.mpx	敵の補給部隊を叩け	적 보급부대를 쳐라
+296	/map/d7map080.mpx;/scenario/sce19.mpx	ＢＬＵＥ軍特殊部隊	BLUE군 특수부대
+297	/map/d7map080.mpx;/scenario/sce19.mpx	ＲＥＤ軍反乱鎮圧部隊	RED군 반란진압부대
+298	/map/d7map080.mpx;/scenario/sce19.mpx	クリムゾン島独立解放戦線	크림슨 섬 독립해방전선
+299	/map/d7map080.mpx;/scenario/sce19.mpx	クリムゾン島の反乱	크림슨 섬의 반란
+302	/map/d7map081.mpx;/scenario/sce20.mpx	ＢＬＵＥ軍上陸艦隊支援部隊	BLUE군 상륙함대지원부대
+303	/map/d7map081.mpx;/scenario/sce20.mpx	ＲＥＤ軍海峡守備艦隊司令部	RED군 해협수비함대사령부
+304	/map/d7map081.mpx;/scenario/sce20.mpx	スカーレット海峡突破作戦	스칼렛 해협 돌파작전
+307	/map/d7map082.mpx;/scenario/sce21.mpx	ＲＥＤ軍侵略部隊	RED군 침략부대
+308	/map/d7map082.mpx;/scenario/sce21.mpx	ゴールデン王国王立防衛軍	골든 왕국 왕립방위군
+309	/map/d7map082.mpx;/scenario/sce21.mpx	狙われた小国	노려진 소국
+312	/map/d7map083.mpx;/scenario/sce22.mpx	ＢＬＵＥ軍先行上陸部隊	BLUE군 선행상륙부대
+313	/map/d7map083.mpx;/scenario/sce22.mpx	ＲＥＤ軍拠点防衛部隊	RED군 거점방위부대
+314	/map/d7map083.mpx;/scenario/sce22.mpx	要塞都市を攻めろ	요새 도시를 공격하라
+317	/map/d7map084.mpx;/scenario/sce23.mpx	ＢＬＵＥ軍上陸決死隊	BLUE군 상륙결사대
+318	/map/d7map084.mpx;/scenario/sce23.mpx	ＲＥＤ軍上陸阻止部隊	RED군 상륙저지부대
+319	/map/d7map084.mpx;/scenario/sce23.mpx	ＹＥＬＬＯＷ軍上陸決死隊	YELLOW군 상륙결사대
+320	/map/d7map084.mpx;/scenario/sce23.mpx	渚の決死部隊	물가의 결사부대
+323	/map/d7map085.mpx	ＢＬＵＥ軍航空援護部隊	BLUE군 항공엄호부대
+324	/map/d7map085.mpx;/scenario/sce24.mpx	ＲＥＤ軍山岳防衛部隊	RED군 산악방위부대
+325	/map/d7map085.mpx	ＹＥＬＬＯＷ軍決死隊	YELLOW군 결사대
+326	/map/d7map085.mpx;/scenario/sce24.mpx	塹壕	참호
+329	/map/d7map086.mpx;/scenario/sce25.mpx	ＢＬＵＥ軍首都占領部隊	BLUE군 수도점령부대
+330	/map/d7map086.mpx;/scenario/sce25.mpx	ＲＥＤ軍最高指令府	RED군 최고지령부
+331	/map/d7map086.mpx;/scenario/sce25.mpx	革命軍	혁명군
+332	/map/d7map086.mpx;/scenario/sce25.mpx	ＹＥＬＬＯＷ軍首都占領部隊	YELLOW군 수도점령부대
+333	/map/d7map086.mpx;/scenario/sce25.mpx	革命の日	혁명의 날
+336	/map/d7map087.mpx;/map/d7map088.mpx	日本	일본
+337	/map/d7map087.mpx;/map/d7map088.mpx	中国	중국
+338	/map/d7map087.mpx;/map/d7map115.mpx;/map/d7map116.mpx;/map/d7map117.mpx;/map/d7map125.mpx;/map/d7map127.mpx;/scenario/02-01.mpx;/scenario/02-02.mpx;/scenario/02-03.mpx;/scenario/04-03.mpx;/scenario/04-04b.mpx	ロシア	러시아
+341	/map/d7map088.mpx;/map/d7map123.mpx;/map/d7map124.mpx;/map/d7map126.mpx;/scenario/04-01.mpx;/scenario/04-02.mpx;/scenario/04-04a.mpx	フランス	프랑스
+342	/map/d7map088.mpx;/map/d7map116.mpx;/map/d7map117.mpx;/scenario/02-02.mpx;/scenario/02-03.mpx	イスラエル	이스라엘
+343	/map/d7map088.mpx	瀬戸内海 Wars 2005	세토 내해 Wars 2005
+348	/map/d7map090.mpx	ヨーロッパ最強決定戦	유럽 최강 결정전
+351	/map/d7map091.mpx	シルクロード戦線	실크로드 전선
+354	/map/d7map092.mpx	東京砂漠	도쿄 사막
+357	/map/d7map093.mpx	Ｓｏｕｔｈ　Ａｗａｚｉ	South Awazi
+358	/map/d7map093.mpx	Ｎｏｒｔｈ　Ａｗａｚｉ	North Awazi
+361	/map/d7map094.mpx	魚翁軍	어옹군
+362	/map/d7map094.mpx	馬公軍	마궁군
+363	/map/d7map094.mpx	澎湖諸島統一戦	펑후 제도 통일전
+366	/map/d7map095.mpx	新興宗教信者衆	신흥종교 신자들
+367	/map/d7map095.mpx	古来宗教教祖	고래종교 교주
+368	/map/d7map095.mpx	新興宗教教祖	신흥종교 교주
+369	/map/d7map095.mpx	古来宗教信者衆	고래종교 신자들
+370	/map/d7map095.mpx	戦の教典	전쟁의 경전
+373	/map/d7map096.mpx	新民主政党	신민주정당
+374	/map/d7map096.mpx	独裁政権	독재정권
+375	/map/d7map096.mpx	民衆	민중
+376	/map/d7map096.mpx	キューバの暁	쿠바의 새벽
+379	/map/d7map097.mpx	戦場にある島	전장에 있는 섬
+382	/map/d7map098.mpx	南の町	남쪽 마을
+383	/map/d7map098.mpx	西の町	서쪽 마을
+384	/map/d7map098.mpx	東の町	동쪽 마을
+385	/map/d7map098.mpx	北の町	북쪽 마을
+386	/map/d7map098.mpx	アイスランド・ラン	아이슬란드 런
+389	/map/d7map099.mpx;/map/d7map100.mpx	救援軍	구원군
+390	/map/d7map099.mpx;/map/d7map100.mpx	ジョリジョルジュ将軍	졸리조르주 장군
+391	/map/d7map099.mpx;/map/d7map100.mpx	ヘッポコ将軍	허접 장군
+392	/map/d7map099.mpx;/map/d7map100.mpx	パパエフ将軍	파파에프 장군
+393	/map/d7map099.mpx	へっぽこ将軍顛末記 前編	허접 장군 전말기 전편
+396	/map/d7map100.mpx	へっぽこ将軍顛末記 後編	허접 장군 전말기 후편
+399	/map/d7map101.mpx	この世界の果てで	이 세계의 끝에서
+402	/map/d7map102.mpx	第１１軍	제11군
+403	/map/d7map102.mpx	セヴァストポリ防衛軍	세바스토폴 방위군
+404	/map/d7map102.mpx	クリミア方面軍	크림 방면군
+405	/map/d7map102.mpx	セヴァストポリ	세바스토폴
+410	/map/d7map104.mpx	激突！陸と空	격돌! 육지와 하늘
+413	/map/d7map105.mpx	大統領	대통령
+414	/map/d7map105.mpx	対抗馬	대항마
+415	/map/d7map105.mpx	イロモノ	색다른 후보
+416	/map/d7map105.mpx	大穴	다크호스
+417	/map/d7map105.mpx	選挙運動実施中！！	선거운동 실시 중!!
+420	/map/d7map106.mpx	インドネシア軍	인도네시아군
+421	/map/d7map106.mpx	フィリピン軍	필리핀군
+422	/map/d7map106.mpx	台湾軍	대만군
+423	/map/d7map106.mpx	シンガポール軍	싱가포르군
+424	/map/d7map106.mpx	経済大国への道	경제대국으로 가는 길
+427	/map/d7map107.mpx	世界経済の中心	세계 경제의 중심
+428	/map/d7map107.mpx	ヨーロッパ不況	유럽 불황
+429	/map/d7map107.mpx	アフリカ不況	아프리카 불황
+430	/map/d7map107.mpx	アジア不況	아시아 불황
+431	/map/d7map107.mpx	世界不況をぶっ飛ばせ！	세계 불황을 날려 버려라!
+434	/map/d7map108.mpx	南方軍集団	남부집단군
+435	/map/d7map108.mpx	中央正面軍	중앙전선군
+436	/map/d7map108.mpx	中央軍集団	중부집단군
+437	/map/d7map108.mpx	ヴォロネジ正面軍	보로네시 전선군
+438	/map/d7map108.mpx	クルスク	쿠르스크
+441	/map/d7map109.mpx	辺境の町	변경 마을
+442	/map/d7map109.mpx	超絶繁栄都市	초절정 번영 도시
+443	/map/d7map109.mpx	地方都市	지방 도시
+444	/map/d7map109.mpx	都会への憧憬	도시에 대한 동경
+447	/map/d7map110.mpx	シャ族	샤족
+448	/map/d7map110.mpx	ペイ族	페이족
+449	/map/d7map110.mpx	ナン族	난족
+450	/map/d7map110.mpx	トー族	토족
+451	/map/d7map110.mpx	密林を統べる者	밀림을 다스리는 자
+454	/map/d7map111.mpx	露西亜軍	러시아군
+455	/map/d7map111.mpx	自衛隊紅師団	자위대 홍사단
+456	/map/d7map111.mpx	自衛隊碧師団	자위대 벽사단
+457	/map/d7map111.mpx	自衛隊金師団	자위대 금사단
+458	/map/d7map111.mpx	青森攻防戦	아오모리 공방전
+461	/map/d7map112.mpx;/tutorial/tutorial.mpx	チュートリアル	튜토리얼
+466	/map/d7map114.mpx;/scenario/01-02.mpx	グラデュエーション	그래듀에이션
+469	/map/d7map115.mpx;/map/d7map116.mpx;/scenario/02-01.mpx;/scenario/02-02.mpx	トルコ	터키
+470	/map/d7map115.mpx;/scenario/02-01.mpx	ボスポラスを越えて	보스포루스를 넘어
+473	/map/d7map116.mpx;/scenario/02-02.mpx	キプロス駐留軍	키프로스 주둔군
+474	/map/d7map116.mpx;/scenario/02-02.mpx	キプロスの涙	키프로스의 눈물
+477	/map/d7map117.mpx;/scenario/02-03.mpx	アラブ連合軍	아랍 연합군
+478	/map/d7map117.mpx;/scenario/02-03.mpx	レバノン駐留軍	레바논 주둔군
+479	/map/d7map117.mpx;/scenario/02-03.mpx	聖戦を遂行する者たち	성전을 수행하는 자들
+482	/map/d7map118.mpx;/scenario/03-01.mpx	冬の訪れ	겨울의 도래
+485	/map/d7map119.mpx;/scenario/03-02.mpx	大河口の原野	큰 하구의 들판
+488	/map/d7map120.mpx;/scenario/03-03.mpx	雪泥の中	눈 진창 속에서
+491	/map/d7map121.mpx;/scenario/03-04.mpx	砂漠の雪	사막의 눈
+494	/map/d7map122.mpx;/scenario/03-05.mpx	五火口湖	다섯 화구호
+497	/map/d7map123.mpx;/map/d7map124.mpx;/map/d7map125.mpx;/map/d7map126.mpx;/map/d7map127.mpx;/map/d7map128.mpx;/scenario/04-01.mpx;/scenario/04-02.mpx;/scenario/04-03.mpx;/scenario/04-04a.mpx;/scenario/04-04b.mpx;/scenario/04-05.mpx	オーストリア－ドイツ連邦	오스트리아-독일 연방
+498	/map/d7map123.mpx;/scenario/04-01.mpx	ネーデルランド	네덜란드
+501	/map/d7map124.mpx;/scenario/04-02.mpx	バスノルマンディ	바스노르망디
+504	/map/d7map125.mpx;/scenario/04-03.mpx	ビエルコポルスカ	비엘코폴스카
+507	/map/d7map126.mpx;/scenario/04-04a.mpx	「錨をあげる出口」作戦	「닻을 올리는 출구」 작전
+510	/map/d7map127.mpx;/scenario/04-04b.mpx	「錨をあげる入り口」作戦	「닻을 올리는 입구」 작전
+513	/map/d7map128.mpx;/scenario/04-05.mpx	アイルランド駐留軍	아일랜드 주둔군
+514	/map/d7map128.mpx;/scenario/04-05.mpx	アイルランド	아일랜드
+515	/map/d7map128.mpx;/scenario/04-05.mpx	ノックオン・バックドア	노크 온 백도어
+518	/map/d7map129.mpx;/map/d7map130.mpx;/scenario/04-06.mpx;/scenario/04-07.mpx	オーストリア	오스트리아
+519	/map/d7map129.mpx;/map/d7map130.mpx;/scenario/04-06.mpx;/scenario/04-07.mpx	ドイツ	독일
+520	/map/d7map129.mpx;/scenario/04-06.mpx	ヘッセン	헤센
+523	/map/d7map130.mpx;/scenario/04-07.mpx	チェコ	체코
+524	/map/d7map130.mpx;/scenario/04-07.mpx	ベーマーバルト	뵈머발트
+530	/scenario/sce24.mpx	ＢＬＵＥ軍決死突撃部隊	BLUE군 결사돌격부대
+605	/demo/data01.dat	冒法l$H@	冒法l$H@
+608	/demo/data01.dat	`狢	`狢
+611	/demo/data02.dat	瑩<	瑩<
+612	/demo/data03.dat	8杞a	8杞a
+615	/demo/data03.dat	璞s	璞s
+616	/demo/data03.dat	瑪y	瑪y
+621	/demo/data06.dat	魑@	魑@
+626	/demo/data08.dat	@蜃o	@蜃o
+627	/data/7unit.dat	Ｆ－１５Ｊ　イーグル	F-15J 이글
+628	/data/7unit.dat	Ｆ－１４　トムキャット	F-14 톰캣
+629	/data/7unit.dat	Ｆ－３５Ｂ	F-35B
+630	/data/7unit.dat	ＭｉＧ－３１	MiG-31
+631	/data/7unit.dat	Ｓｕ－２７　フランカー	Su-27 플랭커
+632	/data/7unit.dat	トーネード　Ｆ．３	토네이도 F.3
+633	/data/7unit.dat	Ｆ－２２　ラプター	F-22 랩터
+634	/data/7unit.dat	Ｆ－４ＥＪ改	F-4EJ개
+635	/data/7unit.dat	Ｆ－１５　イーグル	F-15 이글
+636	/data/7unit.dat	Ｆ－１６Ｃ	F-16C
+637	/data/7unit.dat	Ｆ－１６	F-16
+638	/data/7unit.dat	ＭｉＧ－２９	MiG-29
+639	/data/7unit.dat	Ｓｕ－３５	Su-35
+640	/data/7unit.dat	Ｓｕ－３３　フランカー	Su-33 플랭커
+641	/data/7unit.dat	ＥＦ－２０００	EF-2000
+642	/data/7unit.dat	Ｆ－４Ｆ－ＩＣＥ	F-4F-ICE
+643	/data/7unit.dat	ラファールＭ	라팔M
+644	/data/7unit.dat	ラファールＤ	라팔D
+645	/data/7unit.dat	ミラージュ２０００	미라주2000
+646	/data/7unit.dat	ミラージュＦ－１	미라주F-1
+647	/data/7unit.dat	Ｆ－１５　バズ	F-15 바즈
+648	/data/7unit.dat	Ｆ－１６　バラク	F-16 바라크
+649	/data/7unit.dat	Ｆ－４Ｅ－２０００	F-4E-2000
+650	/data/7unit.dat	殲撃１１型	섬격11형
+651	/data/7unit.dat	殲撃１０型	섬격10형
+652	/data/7unit.dat	殲撃８型Ⅱ	섬격8형Ⅱ
+653	/data/7unit.dat	Ｆ－３５Ａ	F-35A
+654	/data/7unit.dat	Ｆ－２	F-2
+655	/data/7unit.dat	Ｆ－１５Ｅ	F-15E
+656	/data/7unit.dat	Ｆ／Ａ－１８Ｅ	F/A-18E
+657	/data/7unit.dat	Ｆ／Ａ－１８　ホーネット	F/A-18 호닛
+658	/data/7unit.dat	Ｓｕ－３４	Su-34
+659	/data/7unit.dat	Ｓｕ－２４　フェンサー	Su-24 펜서
+660	/data/7unit.dat	トーネード　ＩＤＳ	토네이도 IDS
+661	/data/7unit.dat	トーネード　ＧＲ．４	토네이도 GR.4
+662	/data/7unit.dat	Ｆ－１５Ｉ　ラーム	F-15I 라암
+663	/data/7unit.dat	クフィルＣ－７	크피르C-7
+664	/data/7unit.dat	Ｓｕ－３０ＭＫＫ	Su-30MKK
+665	/data/7unit.dat	殲轟７型	섬굉7형
+666	/data/7unit.dat	Ｆ－１１７　ナイトホーク	F-117 나이트호크
+667	/data/7unit.dat	ＦＢ－２２	FB-22
+668	/data/7unit.dat	Ｆ－１	F-1
+669	/data/7unit.dat	ＡＣ－１３０Ｕ	AC-130U
+670	/data/7unit.dat	Ａ－１０	A-10
+671	/data/7unit.dat	Ｓｕ－２５	Su-25
+672	/data/7unit.dat	ジャギュア　ＧＲ．３	재규어 GR.3
+673	/data/7unit.dat	ジャギュアＡ	재규어A
+674	/data/7unit.dat	シュペルエタンダール	쉬페르 에탕다르
+675	/data/7unit.dat	Ａ－４Ｎ　スカイホーク	A-4N 스카이호크
+676	/data/7unit.dat	強撃５型	강격5형
+677	/data/7unit.dat	ＡＶ－８Ｂ　ハリアー	AV-8B 해리어
+678	/data/7unit.dat	シーハリアー　ＦＡ．２	시해리어 FA.2
+679	/data/7unit.dat	ハリアー　ＧＲ．７	해리어 GR.7
+680	/data/7unit.dat	Ｆ－３５Ｃ	F-35C
+681	/data/7unit.dat	Ｂ－２　スピリット	B-2 스피릿
+682	/data/7unit.dat	Ｂ－１Ｂ　ランサー	B-1B 랜서
+683	/data/7unit.dat	Ｔｕ－２２Ｍ	Tu-22M
+684	/data/7unit.dat	轟炸６型	굉작6형
+685	/data/7unit.dat	Ｐ－３Ｃ　オライオン	P-3C 오라이온
+686	/data/7unit.dat	Ｓ－３Ｂ　バイキング	S-3B 바이킹
+687	/data/7unit.dat	Ｉｌ－３８　メイ	Il-38 메이
+688	/data/7unit.dat	アトランティック	아틀란티크
+689	/data/7unit.dat	ニムロッド　ＭＲ－２	님로드 MR-2
+690	/data/7unit.dat	アトランティック２	아틀란티크2
+691	/data/7unit.dat	水轟５型	수굉5형
+692	/data/7unit.dat	ＥＣ－１	EC-1
+693	/data/7unit.dat	ＥＡ－６Ｂ　プラウラー	EA-6B 프라우러
+694	/data/7unit.dat	Ａｎ－１２　カブ	An-12 커브
+695	/data/7unit.dat	トーネードＥＣＲ	토네이도ECR
+696	/data/7unit.dat	ＤＣ－８　ＳＡＲＩＧ	DC-8 SARIGUE
+697	/data/7unit.dat	ＲＦ－４ＥＪ改	RF-4EJ개
+698	/data/7unit.dat	ＲＦ／Ａ－１８	RF/A-18
+699	/data/7unit.dat	ＭｉＧ－２５Ｒ	MiG-25R
+700	/data/7unit.dat	トーネードＲＥＣＣＥ	토네이도RECCE
+701	/data/7unit.dat	トーネード ＧＲ．１Ａ	토네이도 GR.1A
+702	/data/7unit.dat	ミラージュＦ－１ＣＲ	미라주F-1CR
+703	/data/7unit.dat	ＲＦ－４　ファントムⅡ	RF-4 팬텀Ⅱ
+704	/data/7unit.dat	殲偵６型	섬정6형
+705	/data/7unit.dat	Ｅ－７６７	E-767
+706	/data/7unit.dat	Ｅ－２Ｃ　ホークアイ	E-2C 호크아이
+707	/data/7unit.dat	Ｅ－３Ａ　セントリー	E-3A 센트리
+708	/data/7unit.dat	Ａ－５０　メインステイ	A-50 메인스테이
+709	/data/7unit.dat	Ｅ－３Ｆ	E-3F
+710	/data/7unit.dat	ファルコン７０７	팰컨707
+711	/data/7unit.dat	Ｃ－１	C-1
+712	/data/7unit.dat	Ｃ－１７	C-17
+713	/data/7unit.dat	Ｃ－１３０	C-130
+714	/data/7unit.dat	Ａｎ－１２４　ルスラン	An-124 루슬란
+715	/data/7unit.dat	Ｉｌ－７６	Il-76
+716	/data/7unit.dat	Ｃ－１６０	C-160
+717	/data/7unit.dat	運輸８型	운수8형
+718	/data/7unit.dat	ＫＣ－１３５	KC-135
+719	/data/7unit.dat	Ｉｌ－７８　マイダス	Il-78 마이다스
+720	/data/7unit.dat	トライスター　Ｋ１	트라이스타 K1
+721	/data/7unit.dat	ＫＣ－１３５ＦＲ	KC-135FR
+722	/data/7unit.dat	ＫＣ－１３０	KC-130
+723	/data/7unit.dat	ＲＡＨ－６６　コマンチ	RAH-66 코만치
+724	/data/7unit.dat	ＡＨ－１Ｓコブラ	AH-1S코브라
+725	/data/7unit.dat	ＡＨ－１ＳコブラＳＰ１	AH-1S코브라SP1
+726	/data/7unit.dat	ＡＨ－１ＳコブラＳＰ２	AH-1S코브라SP2
+727	/data/7unit.dat	ＡＨ－１Wスーパーコブラ	AH-1W슈퍼코브라
+728	/data/7unit.dat	ＡＨ－６４　アパッチ	AH-64 아파치
+729	/data/7unit.dat	Ｍｉ－２４　ハインド	Mi-24 하인드
+730	/data/7unit.dat	Ｋａ－５０　ホーカム	Ka-50 호컴
+731	/data/7unit.dat	ＰＡＨ－１	PAH-1
+732	/data/7unit.dat	Ｂｏ－１０５Ｍ	Bo-105M
+733	/data/7unit.dat	ＵＨＵ　ティーガー	UHU 티거
+734	/data/7unit.dat	ＳＡ－３４２　ガゼル	SA-342 가젤
+735	/data/7unit.dat	ティガー	티거
+736	/data/7unit.dat	ＡＨ－１　コブラ	AH-1 코브라
+737	/data/7unit.dat	ＳＨ－６０　シーホーク	SH-60 시호크
+738	/data/7unit.dat	Ｋａ－２７　ヘリックス	Ka-27 헬릭스
+739	/data/7unit.dat	ＥＨ－１０１　マリーン	EH-101 멀린
+740	/data/7unit.dat	リンクス　Ｍｋ．８	링스 Mk.8
+741	/data/7unit.dat	ＡＳ－５６５　パンサー	AS-565 팬서
+742	/data/7unit.dat	武直９型Ａ	무직9형A
+743	/data/7unit.dat	ＵＨ－１　イロコイ	UH-1 이로쿼이
+744	/data/7unit.dat	ＵＨ－６０	UH-60
+745	/data/7unit.dat	Ｍｉ－１７　ヒップＨ	Mi-17 힙H
+746	/data/7unit.dat	リンクス　Ｍｋ．９	링스 Mk.9
+747	/data/7unit.dat	ＳＡ－３３０　ピューマ	SA-330 퓨마
+748	/data/7unit.dat	直昇９型	직승9형
+749	/data/7unit.dat	ＣＨ－４７　チヌーク	CH-47 치누크
+750	/data/7unit.dat	Ｖ－２２　オスプリ	V-22 오스프리
+751	/data/7unit.dat	Ｍｉ－２６　ヘイロー	Mi-26 헤일로
+752	/data/7unit.dat	ＣＨ－５３	CH-53
+753	/data/7unit.dat	ＡＳ－５３２　クーガー	AS-532 쿠거
+754	/data/7unit.dat	ＯＨ－１	OH-1
+755	/data/7unit.dat	ＯＨ－５８Ｄ	OH-58D
+756	/data/7unit.dat	Ｋａ－５２　ホーカムＢ	Ka-52 호컴B
+757	/data/7unit.dat	ＡＳ－５３２ホライゾン	AS-532호라이즌
+758	/data/7unit.dat	ヒューズ５００ＭＤ	휴즈500MD
+759	/data/7unit.dat	９０式戦車	90식 전차
+760	/data/7unit.dat	９０式戦車ＳＰ１	90식 전차SP1
+761	/data/7unit.dat	９０式戦車ＳＰ２	90식 전차SP2
+762	/data/7unit.dat	７４式戦車	74식 전차
+763	/data/7unit.dat	７４式戦車ＳＰ１	74식 전차SP1
+764	/data/7unit.dat	７４式戦車ＳＰ２	74식 전차SP2
+765	/data/7unit.dat	６１式戦車ＳＰ	61식 전차SP
+766	/data/7unit.dat	Ｍ－１Ａ２　エイブラムス	M-1A2 에이브럼스
+767	/data/7unit.dat	Ｍ－１　エイブラムス	M-1 에이브럼스
+768	/data/7unit.dat	Ｔ－８０	T-80
+769	/data/7unit.dat	Ｔ－９０	T-90
+770	/data/7unit.dat	Ｔ－７２	T-72
+771	/data/7unit.dat	レオパルト２Ａ５	레오파르트2A5
+772	/data/7unit.dat	レオパルト２Ａ６	레오파르트2A6
+773	/data/7unit.dat	レオパルト２	레오파르트2
+774	/data/7unit.dat	チャレンジャー２	챌린저2
+775	/data/7unit.dat	チャレンジャー	챌린저
+776	/data/7unit.dat	ルクレール	르클레르
+777	/data/7unit.dat	ＡＭＸ－３０Ｂ２	AMX-30B2
+778	/data/7unit.dat	メルカバＭｋ．４	메르카바Mk.4
+779	/data/7unit.dat	メルカバＭｋ．３	메르카바Mk.3
+780	/data/7unit.dat	メルカバＭｋ．２	메르카바Mk.2
+781	/data/7unit.dat	マガフ７	마가흐7
+782	/data/7unit.dat	９８式戦車	98식 전차
+783	/data/7unit.dat	８８式戦車Ｃ	88식 전차C
+784	/data/7unit.dat	８８式戦車Ｂ	88식 전차B
+785	/data/7unit.dat	９９式軽戦車	99식 경전차
+786	/data/7unit.dat	６９式戦車	69식 전차
+787	/data/7unit.dat	６３式軽戦車	63식 경전차
+788	/data/7unit.dat	８７式偵察警戒車	87식 정찰경계차
+789	/data/7unit.dat	Ｍ－３　ブラッドリー	M-3 브래들리
+790	/data/7unit.dat	ＢＲＭ－１	BRM-1
+791	/data/7unit.dat	ＢＲＤＭ－２	BRDM-2
+792	/data/7unit.dat	フェネク	페넥
+793	/data/7unit.dat	ＳＰｚ－２　ルクス	SPz-2 룩스
+794	/data/7unit.dat	ＡＭＸ－１０ＲＣ	AMX-10RC
+795	/data/7unit.dat	ラムタ　ＲＢＹ	람타 RBY
+796	/data/7unit.dat	偵察部隊	정찰부대
+797	/data/7unit.dat	軽装甲機動車	경장갑기동차
+798	/data/7unit.dat	ＢＭＤ－３	BMD-3
+799	/data/7unit.dat	ヴィーゼルＭＫ．２０Ａ１	비젤MK.20A1
+800	/data/7unit.dat	ヴィーゼルＴＯＷ	비젤TOW
+801	/data/7unit.dat	セイバー	세이버
+802	/data/7unit.dat	ＶＢＬ	VBL
+803	/data/7unit.dat	９６式多目的誘導弾	96식 다목적유도탄
+804	/data/7unit.dat	６０式自走無反動砲ＳＰ	60식 자주무반동포SP
+805	/data/7unit.dat	忍者部隊・狂鬼頭	닌자부대・광귀두
+806	/data/7unit.dat	ＬＡＶ－ＡＴ	LAV-AT
+807	/data/7unit.dat	Ｍ－９０１　ＩＴＶ	M-901 ITV
+808	/data/7unit.dat	ＢＲＤＭ－３	BRDM-3
+809	/data/7unit.dat	２Ｓ２５	2S25
+810	/data/7unit.dat	ＲＪＰｚ　ヤグアル２	RJPz 야구아르2
+811	/data/7unit.dat	ＶＣＡＣ－ＨＯＴ	VCAC-HOT
+812	/data/7unit.dat	８９式対戦車自走砲	89식 대전차자주포
+813	/data/7unit.dat	ストライカー	스트라이커
+814	/data/7unit.dat	９９式自走榴弾砲	99식 자주유탄포
+815	/data/7unit.dat	７５式自走榴弾砲	75식 자주유탄포
+816	/data/7unit.dat	Ｍ－１０９Ａ６	M-109A6
+817	/data/7unit.dat	Ｍ－１０９	M-109
+818	/data/7unit.dat	２Ｓ１９　ＭＳＴＡ－Ｓ	2S19 MSTA-S
+819	/data/7unit.dat	２Ｓ３　アカーツィア	2S3 아카치야
+820	/data/7unit.dat	ＰｚＨ２０００	PzH2000
+821	/data/7unit.dat	ＡＳ－９０	AS-90
+822	/data/7unit.dat	ＡＭＸ－３０ＧＣＴ	AMX-30GCT
+823	/data/7unit.dat	ＡＵ－Ｆ－２	AU-F-2
+824	/data/7unit.dat	ＰＬＺ－４５	PLZ-45
+825	/data/7unit.dat	８３式自走砲	83식 자주포
+826	/data/7unit.dat	ＭＬＲＳ	MLRS
+827	/data/7unit.dat	９Ａ５２　スメルチ	9A52 스메르치
+828	/data/7unit.dat	９Ｐ１４０　ウーラガン	9P140 우라간
+829	/data/7unit.dat	８９式自走ロケット砲	89식 자주로켓포
+830	/data/7unit.dat	８７式自走高射機関砲	87식 자주고사기관포
+831	/data/7unit.dat	８７式自走対空砲ＳＰ	87식 자주대공포SP
+832	/data/7unit.dat	２Ｓ６Ｍ　ツングースカ	2S6M 퉁구스카
+833	/data/7unit.dat	ＺＳＵ－２３－４　シルカ	ZSU-23-4 실카
+834	/data/7unit.dat	ゲパルト	게파르트
+835	/data/7unit.dat	Ｍ－１６３　マクベト	M-163 맥베스
+836	/data/7unit.dat	ＰＧＺ－９５	PGZ-95
+837	/data/7unit.dat	８８式対空自走砲	88식 대공자주포
+838	/data/7unit.dat	９３式近ＳＡＭ	93식 근SAM
+839	/data/7unit.dat	ＬＡＶ－ＡＤ	LAV-AD
+840	/data/7unit.dat	アベンジャー	어벤저
+841	/data/7unit.dat	トール　Ｍ１	토르 M1
+842	/data/7unit.dat;/data/7weapon.dat	ローラント	롤란트
+843	/data/7unit.dat;/data/7weapon.dat	スターストリーク	스타스트리크
+844	/data/7unit.dat	ＡＭＸ－３０Ｒ　ロラン	AMX-30R 롤랑
+845	/data/7unit.dat	Ｍ－４８　チャパラル	M-48 채퍼럴
+846	/data/7unit.dat	対空砲　移動型	대공포 이동형
+847	/data/7unit.dat	１５５ｍｍ砲　移動型	155mm포 이동형
+848	/data/7unit.dat	１５２ｍｍ砲　移動型	152mm포 이동형
+849	/data/7unit.dat	ホーク　移動型	호크 이동형
+850	/data/7unit.dat	パトリオット　移動型	패트리어트 이동형
+851	/data/7unit.dat	ＡＴＡＣＭＳ　移動型	ATACMS 이동형
+852	/data/7unit.dat	Ｓ－３００ＰＭＵ　移動型	S-300PMU 이동형
+853	/data/7unit.dat	８９式装甲戦闘車	89식 장갑전투차
+854	/data/7unit.dat	Ｍ－２　ブラッドリー	M-2 브래들리
+855	/data/7unit.dat	ＬＡＶ－２５	LAV-25
+856	/data/7unit.dat	ＢＴＲ－Ｔ	BTR-T
+857	/data/7unit.dat	ＢＭＰ－３	BMP-3
+858	/data/7unit.dat	マルダーＡ３	마르더A3
+859	/data/7unit.dat	ウォーリア	워리어
+860	/data/7unit.dat	ＡＭＸ－１０Ｐ	AMX-10P
+861	/data/7unit.dat	８６式歩兵戦車	86식 보병전차
+862	/data/7unit.dat	９６式装輪装甲車	96식 차륜장갑차
+863	/data/7unit.dat	７３式装甲車	73식 장갑차
+864	/data/7unit.dat	トラック	트럭
+865	/data/7unit.dat	Ｍ－１１３	M-113
+866	/data/7unit.dat	ＢＴＲ－８０	BTR-80
+867	/data/7unit.dat	ＴＰｚ－１　フクス	TPz-1 푹스
+868	/data/7unit.dat	ＦＶ－４３２	FV-432
+869	/data/7unit.dat	サクソン	색슨
+870	/data/7unit.dat	ＶＡＢ	VAB
+871	/data/7unit.dat	アチザリット	아크자리트
+872	/data/7unit.dat	ＷＺ５５１	WZ551
+873	/data/7unit.dat	９２式ＡＴＧＷ	92식 ATGW
+874	/data/7unit.dat	８５式装甲車	85식 장갑차
+875	/data/7mark.dat;/data/7move.dat;/data/7unit.dat	歩兵	보병
+876	/data/7mark.dat;/data/7unit.dat	空挺部隊	공수부대
+877	/data/7mark.dat;/data/7unit.dat	特殊部隊	특수부대
+878	/data/7mark.dat;/data/7unit.dat	補給車	보급차
+879	/data/7unit.dat	１５５ｍｍ砲　射撃型	155mm포 사격형
+880	/data/7unit.dat	ＡＴＡＣＭＳ　射撃型	ATACMS 사격형
+881	/data/7unit.dat	１５２ｍｍ砲　射撃型	152mm포 사격형
+882	/data/7unit.dat	対空砲　射撃型	대공포 사격형
+883	/data/7unit.dat	ホーク　射撃型	호크 사격형
+884	/data/7unit.dat	パトリオット　射撃型	패트리어트 사격형
+885	/data/7unit.dat	Ｓ－３００ＰＭＵ　射撃型	S-300PMU 사격형
+886	/data/7unit.dat	タイコンデロガ	타이콘데로가
+887	/data/7unit.dat	キーロフ	키로프
+888	/data/7unit.dat	スラヴァ	슬라바
+889	/data/7unit.dat	こんごう	곤고
+890	/data/7unit.dat	むらさめ	무라사메
+891	/data/7unit.dat	はたかぜ	하타카제
+892	/data/7unit.dat	ズムワルト	줌월트
+893	/data/7unit.dat	アーレイバーク	알레이버크
+894	/data/7unit.dat	ウダロイ	우달로이
+895	/data/7unit.dat	ソブレメンヌイ	소브레멘니
+896	/data/7unit.dat	リュッチェンス	뤼첸스
+897	/data/7unit.dat	マンチェスター	맨체스터
+898	/data/7unit.dat	ダーリング	달링
+899	/data/7unit.dat	カサール	카사르
+900	/data/7unit.dat	抗州	항저우
+901	/data/7unit.dat	旅海	뤼하이
+902	/data/7unit.dat	旅滬	뤼후
+903	/data/7unit.dat	Ｏ・Ｈ・ペリー	O・H・페리
+904	/data/7unit.dat	ネウストラシムイ	네우스트라시미
+905	/data/7unit.dat	ザクセン	작센
+906	/data/7unit.dat	ブランデンブルグ	브란덴부르크
+907	/data/7unit.dat	ノーフォーク	노퍽
+908	/data/7unit.dat	ラファイエット	라파예트
+909	/data/7unit.dat	ジョルジュレイグ	조르주레이그
+910	/data/7unit.dat	エイラート	에일라트
+911	/data/7unit.dat	江衛	장웨이
+912	/data/7unit.dat	ニミッツ	니미츠
+913	/data/7unit.dat	アドミラル・クズネツォフ	아드미랄 쿠즈네초프
+914	/data/7unit.dat	シャルル・ドゴール	샤를 드골
+915	/data/7unit.dat	インビンシブル	인빈시블
+916	/data/7unit.dat	サン・アントニオ	샌안토니오
+917	/data/7unit.dat	イワンロゴフ	이반로고프
+918	/data/7unit.dat	ルン	룬
+919	/data/7unit.dat	おおすみ	오스미
+920	/data/7unit.dat	ワスプ	와스프
+921	/data/7unit.dat	アルビオン	앨비언
+922	/data/7unit.dat	フードル	푸드르
+923	/data/7unit.dat	玉庭	위팅
+924	/data/7mark.dat;/data/7unit.dat	輸送艦	수송함
+925	/data/7mark.dat;/data/7unit.dat	補給艦	보급함
+926	/data/7unit.dat	おやしお	오야시오
+927	/data/7unit.dat;/data/7weapon.dat	シーウルフ	시울프
+928	/data/7unit.dat	ヴァージニア	버지니아
+929	/data/7unit.dat	セヴェロドビンスク	세베로드빈스크
+930	/data/7unit.dat	キロ	킬로
+931	/data/7unit.dat	タイプ２１２	타입212
+932	/data/7unit.dat	アスチュート	어스튜트
+933	/data/7unit.dat	トラファルガー	트라팔가
+934	/data/7unit.dat	リュビ	뤼비
+935	/data/7unit.dat	ドルフィン	돌핀
+936	/data/7unit.dat	ガル	갈
+937	/data/7unit.dat	漢	한
+938	/data/7unit.dat	宋	송
+939	/data/7unit.dat	工兵	공병
+940	/data/7unit.dat	F-15J イーグル	F-15J 이글
+941	/data/7unit.dat	F-14 トムキャット	F-14 톰캣
+942	/data/7unit.dat	Su-27 フランカー	Su-27 플랭커
+943	/data/7unit.dat	トーネード F.3	토네이도 F.3
+944	/data/7unit.dat	F-22 ラプター	F-22 랩터
+945	/data/7unit.dat	F-4EJ改	F-4EJ개
+946	/data/7unit.dat	F-15 イーグル	F-15 이글
+947	/data/7unit.dat	Su-33 フランカー	Su-33 플랭커
+948	/data/7unit.dat	ラファールM	라팔M
+949	/data/7unit.dat	ラファールD	라팔D
+950	/data/7unit.dat	ミラージュ2000	미라주2000
+951	/data/7unit.dat	ミラージュ F-1	미라주 F-1
+952	/data/7unit.dat	F-15 バズ	F-15 바즈
+953	/data/7unit.dat	F-16 バラク	F-16 바라크
+954	/data/7unit.dat	殲撃11型	섬격11형
+955	/data/7unit.dat	殲撃10型	섬격10형
+956	/data/7unit.dat	殲撃8型Ⅱ	섬격8형Ⅱ
+957	/data/7unit.dat	F/A-18 ホーネット	F/A-18 호닛
+958	/data/7unit.dat	Su-24 フェンサー	Su-24 펜서
+959	/data/7unit.dat	トーネード IDS	토네이도 IDS
+960	/data/7unit.dat	トーネード GR.4	토네이도 GR.4
+961	/data/7unit.dat	F-15I ラーム	F-15I 라암
+962	/data/7unit.dat	クフィル C-7	크피르 C-7
+963	/data/7unit.dat	殲轟7型	섬굉7형
+964	/data/7unit.dat	F-117 ナイトホーク	F-117 나이트호크
+965	/data/7unit.dat	ジャギュア GR.3	재규어 GR.3
+966	/data/7unit.dat	ジャギュア A	재규어 A
+967	/data/7unit.dat	A-4N スカイホーク	A-4N 스카이호크
+968	/data/7unit.dat	強撃5型	강격5형
+969	/data/7unit.dat	AV-8B ハリアー	AV-8B 해리어
+970	/data/7unit.dat	シーハリアー FA.2	시해리어 FA.2
+971	/data/7unit.dat	ハリアー GR.7	해리어 GR.7
+972	/data/7unit.dat	B-2 スピリット	B-2 스피릿
+973	/data/7unit.dat	B-1B ランサー	B-1B 랜서
+974	/data/7unit.dat	轟炸6型	굉작6형
+975	/data/7unit.dat	P-3C オライオン	P-3C 오라이온
+976	/data/7unit.dat	S-3B バイキング	S-3B 바이킹
+977	/data/7unit.dat	Il-38 メイ	Il-38 메이
+978	/data/7unit.dat	ニムロッド MR-2	님로드 MR-2
+979	/data/7unit.dat	アトランティック2	아틀란티크2
+980	/data/7unit.dat	水轟5型	수굉5형
+981	/data/7unit.dat	EA-6B プラウラー	EA-6B 프라우러
+982	/data/7unit.dat	An-12 カブ	An-12 커브
+983	/data/7unit.dat	トーネードECR	토네이도ECR
+984	/data/7unit.dat	RF-4EJ改	RF-4EJ개
+985	/data/7unit.dat	トーネードRECCE	토네이도RECCE
+986	/data/7unit.dat	トーネード GR.1A	토네이도 GR.1A
+987	/data/7unit.dat	ミラージュ F-1CR	미라주 F-1CR
+988	/data/7unit.dat	RF-4 ファントムⅡ	RF-4 팬텀Ⅱ
+989	/data/7unit.dat	殲偵6型	섬정6형
+990	/data/7unit.dat	E-2C ホークアイ	E-2C 호크아이
+991	/data/7unit.dat	E-3A セントリー	E-3A 센트리
+992	/data/7unit.dat	A-50 メインステイ	A-50 메인스테이
+993	/data/7unit.dat	ファルコン707	팰컨707
+994	/data/7unit.dat	An-124 ルスラン	An-124 루슬란
+995	/data/7unit.dat	運輸8型	운수8형
+996	/data/7unit.dat	Il-78 マイダス	Il-78 마이다스
+997	/data/7unit.dat	トライスター K1	트라이스타 K1
+998	/data/7unit.dat	RAH-66 コマンチ	RAH-66 코만치
+999	/data/7unit.dat	AH-1S コブラ	AH-1S 코브라
+1000	/data/7unit.dat	AH-1S コブラSP1	AH-1S 코브라SP1
+1001	/data/7unit.dat	AH-1S コブラSP2	AH-1S 코브라SP2
+1002	/data/7unit.dat	AH-1Wスーパーコブラ	AH-1W슈퍼코브라
+1003	/data/7unit.dat	AH-64 アパッチ	AH-64 아파치
+1004	/data/7unit.dat	Mi-24 ハインド	Mi-24 하인드
+1005	/data/7unit.dat	Ka-50 ホーカム	Ka-50 호컴
+1006	/data/7unit.dat	UHU ティーガー	UHU 티거
+1007	/data/7unit.dat	SA-342 ガゼル	SA-342 가젤
+1008	/data/7unit.dat	AH-1 コブラ	AH-1 코브라
+1009	/data/7unit.dat	SH-60 シーホーク	SH-60 시호크
+1010	/data/7unit.dat	Ka-27 ヘリックス	Ka-27 헬릭스
+1011	/data/7unit.dat	EH-101 マリーン	EH-101 멀린
+1012	/data/7unit.dat	リンクス Mk.8	링스 Mk.8
+1013	/data/7unit.dat	AS-565 パンサー	AS-565 팬서
+1014	/data/7unit.dat	武直9型A	무직9형A
+1015	/data/7unit.dat	UH-1 イロコイ	UH-1 이로쿼이
+1016	/data/7unit.dat	Mi-17 ヒップH	Mi-17 힙H
+1017	/data/7unit.dat	リンクス Mk.9	링스 Mk.9
+1018	/data/7unit.dat	SA-330 ピューマ	SA-330 퓨마
+1019	/data/7unit.dat	直昇9型	직승9형
+1020	/data/7unit.dat	CH-47 チヌーク	CH-47 치누크
+1021	/data/7unit.dat	V-22 オスプリ	V-22 오스프리
+1022	/data/7unit.dat	Mi-26 ヘイロー	Mi-26 헤일로
+1023	/data/7unit.dat	AS-532 クーガー	AS-532 쿠거
+1024	/data/7unit.dat	Ka-52 ホーカムB	Ka-52 호컴B
+1025	/data/7unit.dat	AS-532ホライゾン	AS-532호라이즌
+1026	/data/7unit.dat	ヒューズ500MD	휴즈500MD
+1027	/data/7unit.dat	90式戦車	90식 전차
+1028	/data/7unit.dat	90式戦車SP1	90식 전차SP1
+1029	/data/7unit.dat	90式戦車SP2	90식 전차SP2
+1030	/data/7unit.dat	74式戦車	74식 전차
+1031	/data/7unit.dat	74式戦車SP1	74식 전차SP1
+1032	/data/7unit.dat	74式戦車SP2	74식 전차SP2
+1033	/data/7unit.dat	61式戦車SP	61식 전차SP
+1034	/data/7unit.dat	M-1A2 エイブラムス	M-1A2 에이브럼스
+1035	/data/7unit.dat	M-1 エイブラムス	M-1 에이브럼스
+1036	/data/7unit.dat	レオパルト2A5	레오파르트2A5
+1037	/data/7unit.dat	レオパルト2A6	레오파르트2A6
+1038	/data/7unit.dat	レオパルト2	레오파르트2
+1039	/data/7unit.dat	チャレンジャー2	챌린저2
+1040	/data/7unit.dat	メルカバMk.4	메르카바Mk.4
+1041	/data/7unit.dat	メルカバMk.3	메르카바Mk.3
+1042	/data/7unit.dat	メルカバMk.2	메르카바Mk.2
+1043	/data/7unit.dat	マガフ7	마가흐7
+1044	/data/7unit.dat	98式戦車	98식 전차
+1045	/data/7unit.dat	88式戦車C	88식 전차C
+1046	/data/7unit.dat	88式戦車B	88식 전차B
+1047	/data/7unit.dat	99式軽戦車	99식 경전차
+1048	/data/7unit.dat	69式戦車	69식 전차
+1049	/data/7unit.dat	63式軽戦車	63식 경전차
+1050	/data/7unit.dat	87式偵察警戒車	87식 정찰경계차
+1051	/data/7unit.dat	M-3 ブラッドリー	M-3 브래들리
+1052	/data/7unit.dat	SPz-2 ルクス	SPz-2 룩스
+1053	/data/7unit.dat	ラムタ RBY	람타 RBY
+1054	/data/7unit.dat	ヴィーゼルMK.20A1	비젤MK.20A1
+1055	/data/7unit.dat	ヴィーゼルTOW	비젤TOW
+1056	/data/7unit.dat	96式多目的誘導弾	96식 다목적유도탄
+1057	/data/7unit.dat	60式自走無反動砲SP	60식자주무반동포SP
+1058	/data/7unit.dat	RJPz ヤグアル2	RJPz 야구아르2
+1059	/data/7unit.dat	89式対戦車自走砲	89식 대전차자주포
+1060	/data/7unit.dat	99式自走榴弾砲	99식 자주유탄포
+1061	/data/7unit.dat	75式自走榴弾砲	75식 자주유탄포
+1062	/data/7unit.dat	2S3 アカーツィア	2S3 아카치야
+1063	/data/7unit.dat	83式自走砲	83식 자주포
+1064	/data/7unit.dat	9A52 スメルチ	9A52 스메르치
+1065	/data/7unit.dat	9P140 ウーラガン	9P140 우라간
+1066	/data/7unit.dat	89式自走ロケット砲	89식 자주로켓포
+1067	/data/7unit.dat	87式自走高射機関砲	87식자주고사기관포
+1068	/data/7unit.dat	87式自走対空砲SP	87식 자주대공포SP
+1069	/data/7unit.dat	2S6M ツングースカ	2S6M 퉁구스카
+1070	/data/7unit.dat	ZSU-23-4 シルカ	ZSU-23-4 실카
+1071	/data/7unit.dat	M-163 マクベト	M-163 맥베스
+1072	/data/7unit.dat	88式対空自走砲	88식 대공자주포
+1073	/data/7unit.dat	93式近SAM	93식 근SAM
+1074	/data/7unit.dat	トール M1	토르 M1
+1075	/data/7unit.dat	AMX-30R ロラン	AMX-30R 롤랑
+1076	/data/7unit.dat	M-48 チャパラル	M-48 채퍼럴
+1077	/data/7unit.dat	対空砲 移動型	대공포 이동형
+1078	/data/7unit.dat	155mm砲 移動型	155mm포 이동형
+1079	/data/7unit.dat	152mm砲 移動型	152mm포 이동형
+1080	/data/7unit.dat	ホーク 移動型	호크 이동형
+1081	/data/7unit.dat	パトリオット 移動型	패트리어트 이동형
+1082	/data/7unit.dat	ATACMS 移動型	ATACMS 이동형
+1083	/data/7unit.dat	S-300PMU 移動型	S-300PMU 이동형
+1084	/data/7unit.dat	89式装甲戦闘車	89식 장갑전투차
+1085	/data/7unit.dat	M-2 ブラッドリー	M-2 브래들리
+1086	/data/7unit.dat	マルダーA3	마르더A3
+1087	/data/7unit.dat	86式歩兵戦車	86식 보병전차
+1088	/data/7unit.dat	96式装輪装甲車	96식 차륜장갑차
+1089	/data/7unit.dat	73式装甲車	73식 장갑차
+1090	/data/7unit.dat	TPz-1 フクス	TPz-1 푹스
+1091	/data/7unit.dat	92式ATGW	92식 ATGW
+1092	/data/7unit.dat	85式装甲車	85식 장갑차
+1093	/data/7unit.dat	155mm砲 射撃型	155mm포 사격형
+1094	/data/7unit.dat	ATACMS 射撃型	ATACMS 사격형
+1095	/data/7unit.dat	152mm砲 射撃型	152mm포 사격형
+1096	/data/7unit.dat	対空砲 射撃型	대공포 사격형
+1097	/data/7unit.dat	ホーク 射撃型	호크 사격형
+1098	/data/7unit.dat	パトリオット 射撃型	패트리어트 사격형
+1099	/data/7unit.dat	S-300PMU 射撃型	S-300PMU 사격형
+1100	/data/7unit.dat	クズネツォフ	쿠즈네초프
+1101	/data/7unit.dat	タイプ212	타입212
+1102	/data/7weapon.dat	武装なし	무장 없음
+1103	/data/7weapon.dat	スカイフラッシュ	스카이플래시
+1104	/data/7weapon.dat	シュペル530	쉬페르530
+1105	/data/7weapon.dat	パイソン4	파이톤4
+1106	/data/7weapon.dat	パイソン3	파이톤3
+1107	/data/7weapon.dat	霹靂11	벽력11
+1108	/data/7weapon.dat	霹靂7	벽력7
+1109	/data/7weapon.dat	霹靂5	벽력5
+1110	/data/7weapon.dat	シーイーグル	시이글
+1111	/data/7weapon.dat	ペンギン Mk.3	펭귄 Mk.3
+1112	/data/7weapon.dat	マーテル	마르텔
+1113	/data/7weapon.dat	エグゾセ AM39	엑조세 AM39
+1114	/data/7weapon.dat	ガブリエル4LR	가브리엘4LR
+1115	/data/7weapon.dat	ガブリエル3AS	가브리엘3AS
+1116	/data/7weapon.dat	2000lbs爆弾	2000lbs폭탄
+1117	/data/7weapon.dat	誘導爆弾	유도폭탄
+1118	/data/7weapon.dat	1000lbs爆弾	1000lbs폭탄
+1119	/data/7weapon.dat	500lbs爆弾	500lbs폭탄
+1120	/data/7weapon.dat	対地ロケット	대지로켓
+1121	/data/7weapon.dat	30mm機関砲	30mm기관포
+1122	/data/7weapon.dat	27mm機関砲	27mm기관포
+1123	/data/7weapon.dat	25mm機関砲	25mm기관포
+1124	/data/7weapon.dat	23mm機関砲	23mm기관포
+1125	/data/7weapon.dat	20mm機関砲	20mm기관포
+1126	/data/7weapon.dat	20mmバルカン砲	20mm벌컨포
+1127	/data/7weapon.dat	30mmガトリング砲	30mm개틀링포
+1128	/data/7weapon.dat	ミストラル	미스트랄
+1129	/data/7weapon.dat	機関銃	기관총
+1130	/data/7weapon.dat	120mm滑腔砲	120mm활강포
+1131	/data/7weapon.dat	120mm砲	120mm포
+1132	/data/7weapon.dat	125mm滑腔砲	125mm활강포
+1133	/data/7weapon.dat	105mm砲	105mm포
+1134	/data/7weapon.dat	100mm砲	100mm포
+1135	/data/7weapon.dat	85mm砲	85mm포
+1136	/data/7weapon.dat	73mm滑腔砲	73mm활강포
+1137	/data/7weapon.dat	40mmグレネード	40mm유탄
+1138	/data/7weapon.dat	60mm迫撃砲	60mm박격포
+1139	/data/7weapon.dat	35mm機関砲	35mm기관포
+1140	/data/7weapon.dat	14.5mm機関銃	14.5mm기관총
+1141	/data/7weapon.dat	40mm機関砲	40mm기관포
+1142	/data/7weapon.dat	37mm機関砲	37mm기관포
+1143	/data/7weapon.dat	25mmガトリング砲	25mm개틀링포
+1144	/data/7weapon.dat	ミラン	밀란
+1145	/data/7weapon.dat	スイングファイア	스윙파이어
+1146	/data/7weapon.dat	バスチオン	바스티온
+1147	/data/7weapon.dat	コンクルス	콩쿠르스
+1148	/data/7weapon.dat	ファゴット	파고트
+1149	/data/7weapon.dat	96式MAT	96식 MAT
+1150	/data/7weapon.dat	重MAT	중MAT
+1151	/data/7weapon.dat	紅箭8	홍전8
+1152	/data/7weapon.dat	紅箭73	홍전73
+1153	/data/7weapon.dat	対戦車ミサイル	대전차미사일
+1154	/data/7weapon.dat	対戦車ロケット	대전차로켓
+1155	/data/7weapon.dat	152mm砲	152mm포
+1156	/data/7weapon.dat	155mm砲	155mm포
+1157	/data/7weapon.dat	122mmロケット弾	122mm로켓탄
+1158	/data/7weapon.dat	220mmロケット弾	220mm로켓탄
+1159	/data/7weapon.dat	227mmロケット弾	227mm로켓탄
+1160	/data/7weapon.dat	300mmロケット弾	300mm로켓탄
+1161	/data/7weapon.dat	近SAM	근SAM
+1162	/data/7weapon.dat	スティンガー	스팅어
+1163	/data/7weapon.dat	対空ミサイル	대공미사일
+1164	/data/7weapon.dat	ライフル	소총
+1165	/data/7weapon.dat	カービン	카빈
+1166	/data/7weapon.dat	シーダート	시다트
+1167	/data/7weapon.dat	クロタル	크로탈
+1168	/data/7weapon.dat	バラク	바라크
+1169	/data/7weapon.dat	紅旗61	홍기61
+1170	/data/7weapon.dat	紅旗7	홍기7
+1171	/data/7weapon.dat	VL-アスロック	VL-애스록
+1172	/data/7weapon.dat	アスロック	애스록
+1173	/data/7weapon.dat	スティングレイ	스팅레이
+1174	/data/7weapon.dat	130mm砲	130mm포
+1175	/data/7weapon.dat	127mm砲	127mm포
+1176	/data/7weapon.dat	114mm砲	114mm포
+1177	/data/7weapon.dat	76mm砲	76mm포
+1178	/data/7weapon.dat	ゴールキーパー	골키퍼
+1179	/data/7weapon.dat	エグゾセ MM40	엑조세 MM40
+1180	/data/7weapon.dat	エグゾセ MM38	엑조세 MM38
+1181	/data/7weapon.dat	ガブリエル 2	가브리엘 2
+1182	/data/7weapon.dat	89式魚雷	89식 어뢰
+1183	/data/7weapon.dat	スピアフィッシュ	스피어피시
+1184	/data/7weapon.dat	エグゾセ SM39	엑조세 SM39
+1185	/data/7weapon.dat	120kg爆弾	120kg폭탄
+1186	/data/7weapon.dat	霹靂8	벽력8
+1187	/data/7weapon.dat	アスピーデ	아스피데
+1188	/data/7weapon.dat	40/25mm機関砲	40/25mm기관포
+1189	/data/7weapon.dat	115mm滑腔砲	115mm활강포
+1190	/data/7weapon.dat	90mm砲	90mm포
+1191	/data/7weapon.dat	122mm砲	122mm포
+1192	/data/7weapon.dat	テセオMk.2	테세오Mk.2
+1193	/data/7weapon.dat	57mm砲	57mm포
+1194	/data/7weapon.dat	エルマ	엘마
+1195	/data/7weapon.dat	81mm迫撃砲	81mm박격포
+1196	/data/7weapon.dat	重機関銃	중기관총
+1197	/data/7weapon.dat	106mm無反動砲	106mm무반동포
+1198	/data/7weapon.dat	迅雷の術	뇌전술
+1199	/data/7weapon.dat	火遁の術	화둔술
+1200	/data/7weapon.dat	大蛇	오로치
+1201	/data/7weapon.dat	地獄手裏剣	지옥 수리검
+1202	/data/7town.dat	首都	수도
+1203	/data/7town.dat	都市	도시
+1204	/data/7town.dat	工場	공장
+1205	/data/7town.dat	空港	공항
+1206	/data/7town.dat	港	항구
+1207	/data/7town.dat	製油所	정유소
+1208	/data/7terrain.dat	道路	도로
+1209	/data/7terrain.dat	平地	평지
+1210	/data/7terrain.dat	砂漠	사막
+1211	/data/7terrain.dat	荒地	황무지
+1212	/data/7terrain.dat	湿地	습지
+1213	/data/7terrain.dat	林	숲
+1214	/data/7terrain.dat	森	삼림
+1215	/data/7terrain.dat	丘	언덕
+1216	/data/7terrain.dat	山	산
+1217	/data/7terrain.dat	山岳	산악
+1218	/data/7terrain.dat	橋	다리
+1219	/data/7terrain.dat	湖	호수
+1220	/data/7terrain.dat	浅瀬	여울
+1221	/data/7terrain.dat	海	바다
+1222	/data/7terrain.dat	深海	심해
+1223	/data/7terrain.dat	雪原	설원
+1224	/data/7terrain.dat	雪林	눈숲
+1225	/data/7terrain.dat	雪森	눈삼림
+1226	/data/7terrain.dat	雪丘	눈언덕
+1227	/data/7terrain.dat	雪山	설산
+1228	/data/7terrain.dat	雪山岳	눈산악
+1229	/data/7terrain.dat	河川	하천
+1230	/data/7mark.dat;/data/7terrain.dat	予備	예비
+1231	/data/7terrain.dat	中立首都	중립 수도
+1232	/data/7terrain.dat	中立都市	중립 도시
+1233	/data/7terrain.dat	中立工場	중립 공장
+1234	/data/7terrain.dat	中立空港	중립 공항
+1235	/data/7terrain.dat	中立港	중립 항구
+1236	/data/7terrain.dat	中立製油所	중립 정유소
+1237	/data/7terrain.dat	青首都	청 수도
+1238	/data/7terrain.dat	青都市	청 도시
+1239	/data/7terrain.dat	青工場	청 공장
+1240	/data/7terrain.dat	青空港	청 공항
+1241	/data/7terrain.dat	青港	청 항구
+1242	/data/7terrain.dat	青製油所	청 정유소
+1243	/data/7terrain.dat	赤首都	적 수도
+1244	/data/7terrain.dat	赤都市	적 도시
+1245	/data/7terrain.dat	赤工場	적 공장
+1246	/data/7terrain.dat	赤空港	적 공항
+1247	/data/7terrain.dat	赤港	적 항구
+1248	/data/7terrain.dat	赤製油所	적 정유소
+1249	/data/7terrain.dat	緑首都	녹 수도
+1250	/data/7terrain.dat	緑都市	녹 도시
+1251	/data/7terrain.dat	緑工場	녹 공장
+1252	/data/7terrain.dat	緑空港	녹 공항
+1253	/data/7terrain.dat	緑港	녹 항구
+1254	/data/7terrain.dat	緑製油所	녹 정유소
+1255	/data/7terrain.dat	黄首都	황 수도
+1256	/data/7terrain.dat	黄都市	황 도시
+1257	/data/7terrain.dat	黄工場	황 공장
+1258	/data/7terrain.dat	黄空港	황 공항
+1259	/data/7terrain.dat	黄港	황 항구
+1260	/data/7terrain.dat	黄製油所	황 정유소
+1261	/data/7mark.dat	要撃機	요격기
+1262	/data/7mark.dat	ステルス戦闘機	스텔스 전투기
+1263	/data/7mark.dat	戦闘機	전투기
+1264	/data/7mark.dat	戦闘攻撃機	전투공격기
+1265	/data/7mark.dat	ステルス攻撃機	스텔스 공격기
+1266	/data/7mark.dat	攻撃機	공격기
+1267	/data/7mark.dat	ＶＴＯＬ機	VTOL기
+1268	/data/7mark.dat	ステルス爆撃機	스텔스 폭격기
+1269	/data/7mark.dat	爆撃機	폭격기
+1270	/data/7mark.dat	対潜哨戒機	대잠초계기
+1271	/data/7mark.dat	電子戦機	전자전기
+1272	/data/7mark.dat	偵察機	정찰기
+1273	/data/7mark.dat	早期警戒機	조기경보기
+1274	/data/7mark.dat	輸送機	수송기
+1275	/data/7mark.dat	給油機	급유기
+1276	/data/7mark.dat	ステルス攻撃ヘリ	스텔스 공격헬기
+1277	/data/7mark.dat	攻撃ヘリ	공격헬기
+1278	/data/7mark.dat	対潜ヘリ	대잠헬기
+1279	/data/7mark.dat	空中機動歩兵	공중기동보병
+1280	/data/7mark.dat	輸送ヘリ	수송헬기
+1281	/data/7mark.dat	主力戦車	주력전차
+1282	/data/7mark.dat	軽戦車	경전차
+1283	/data/7mark.dat	偵察車両	정찰차량
+1284	/data/7mark.dat	戦車駆逐車	구축전차
+1285	/data/7mark.dat	自走砲	자주포
+1286	/data/7mark.dat	自走ロケット砲	자주로켓포
+1287	/data/7mark.dat	自走対空砲	자주대공포
+1288	/data/7mark.dat	自走対空ミサイル	자주대공미사일
+1289	/data/7mark.dat	砲兵車両	포병차량
+1290	/data/7mark.dat	ミサイル砲兵車両	미사일포병차량
+1291	/data/7mark.dat	輸送車	수송차
+1292	/data/7mark.dat	歩兵戦闘車	보병전투차
+1293	/data/7mark.dat	機動歩兵	기동보병
+1294	/data/7mark.dat	砲兵陣地	포병진지
+1295	/data/7mark.dat	対空陣地	대공진지
+1296	/data/7mark.dat	対空ミサイル陣地	대공미사일진지
+1297	/data/7mark.dat	巡洋艦	순양함
+1298	/data/7mark.dat	駆逐艦	구축함
+1299	/data/7mark.dat	フリゲート	프리깃
+1300	/data/7mark.dat	空母	항공모함
+1301	/data/7mark.dat	ヘリ空母	헬기항모
+1302	/data/7mark.dat	揚陸艦	상륙함
+1303	/data/7mark.dat	ホバークラフト	호버크래프트
+1304	/data/7mark.dat	潜水艦	잠수함
+1305	/data/7mark.dat	工作部隊	공작부대
+1306	/data/7move.dat	移動不可	이동 불가
+1307	/data/7move.dat	航空<高・中空>	항공<고・중공>
+1308	/data/7move.dat	航空<低空>	항공<저공>
+1309	/data/7move.dat	航空<超低空>	항공<초저공>
+1310	/data/7move.dat	ヘリ<中空>	헬기<중공>
+1311	/data/7move.dat	ヘリ<低空>	헬기<저공>
+1312	/data/7move.dat	ヘリ<超低空>	헬기<초저공>
+1313	/data/7move.dat	キャタピラA	무한궤도A
+1314	/data/7move.dat	キャタピラB	무한궤도B
+1315	/data/7move.dat	キャタピラC	무한궤도C
+1316	/data/7move.dat	キャタピラD	무한궤도D
+1317	/data/7move.dat	キャタピラE	무한궤도E
+1318	/data/7move.dat	タイヤA	차륜A
+1319	/data/7move.dat	タイヤB	차륜B
+1320	/data/7move.dat	タイヤC	차륜C
+1321	/data/7move.dat	タイヤD	차륜D
+1322	/data/7move.dat	タイヤE	차륜E
+1323	/data/7move.dat	艦船A	함선A
+1324	/data/7move.dat	艦船B	함선B
+1325	/data/7move.dat	揚陸艦A	상륙함A
+1326	/data/7move.dat	揚陸艦B	상륙함B
+1327	/data/7move.dat	潜水艦A<浮上>	잠수함A<부상>
+1328	/data/7move.dat	潜水艦B<浮上>	잠수함B<부상>
+1329	/data/7move.dat	潜水艦A<潜水>	잠수함A<잠항>
+1330	/data/7move.dat	潜水艦B<潜水>	잠수함B<잠항>

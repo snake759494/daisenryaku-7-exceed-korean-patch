@@ -1,0 +1,988 @@
+archive	entry	image	box	ko
+/bg/bg01_title.afs	0	0	[150, 14, 340, 24]	대전략 VII 익시드
+/bg/bg01_title.afs	1	0	[150, 14, 340, 24]	대전략 VII 익시드
+/scenario/cam01.afs	1	0	[0, 150, 192, 18]	BLUE군 자주포
+/scenario/cam01.afs	1	0	[194, 150, 190, 18]	RED군 정찰차량
+/scenario/cam01.afs	1	0	[0, 345, 192, 18]	BLUE군 주력전차
+/scenario/cam01.afs	1	0	[194, 345, 190, 18]	RED군 자주포
+/scenario/cam01.afs	1	0	[388, 7, 34, 346]	퍼스트 배틀필드
+/scenario/cam02.afs	1	0	[0, 150, 192, 18]	BLUE군 진압 부대
+/scenario/cam02.afs	1	0	[194, 150, 190, 18]	RED군 공중기동보병
+/scenario/cam02.afs	1	0	[0, 345, 192, 18]	BLUE군 주력전차 부대
+/scenario/cam02.afs	1	0	[194, 345, 190, 18]	RED군 정찰 부대
+/scenario/cam02.afs	1	0	[388, 42, 34, 242]	졸업
+/scenario/cam03.afs	1	0	[0, 150, 192, 18]	BLUE군 신병기 부대
+/scenario/cam03.afs	1	0	[194, 150, 190, 18]	RED군 메르카바 전차대
+/scenario/cam03.afs	1	0	[0, 345, 192, 18]	BLUE군 정찰기
+/scenario/cam03.afs	1	0	[194, 345, 190, 18]	RED군 침공 부대
+/scenario/cam03.afs	1	0	[388, 37, 34, 253]	보스포루스를 넘어
+/scenario/cam04.afs	1	0	[0, 150, 192, 18]	YELLOW군 물자 반입 차량
+/scenario/cam04.afs	1	0	[194, 150, 190, 18]	RED군 전투공격기
+/scenario/cam04.afs	1	0	[0, 345, 192, 18]	BLUE군 대공 차량
+/scenario/cam04.afs	1	0	[194, 345, 190, 18]	RED군 공격헬기
+/scenario/cam04.afs	1	0	[388, 74, 34, 177]	키프로스의 눈물
+/scenario/cam05.afs	1	0	[0, 150, 192, 18]	BLUE군 포병진지
+/scenario/cam05.afs	1	0	[194, 150, 190, 18]	RED군 공장 제압 부대
+/scenario/cam05.afs	1	0	[0, 345, 192, 18]	BLUE군 정찰차량
+/scenario/cam05.afs	1	0	[194, 345, 190, 18]	RED군 기동보병
+/scenario/cam05.afs	1	0	[388, 27, 34, 291]	성전을 수행하는 자들
+/scenario/cam06.afs	1	0	[0, 150, 192, 18]	BLUE군 대잠초계기
+/scenario/cam06.afs	1	0	[194, 150, 190, 18]	출항하는 RED군 잠수함
+/scenario/cam06.afs	1	0	[0, 345, 192, 18]	BLUE군 수송선
+/scenario/cam06.afs	1	0	[194, 345, 190, 18]	RED군 정찰기
+/scenario/cam06.afs	1	0	[388, 94, 34, 127]	겨울의 도래
+/scenario/cam07.afs	1	0	[0, 150, 192, 18]	RED군 탄약 공장
+/scenario/cam07.afs	1	0	[194, 150, 190, 18]	YELLOW군 경전차
+/scenario/cam07.afs	1	0	[0, 345, 192, 18]	RED군 공격헬기
+/scenario/cam07.afs	1	0	[194, 345, 190, 18]	YELLOW군 보병
+/scenario/cam07.afs	1	0	[388, 76, 34, 186]	큰 하구의 들판
+/scenario/cam08.afs	1	0	[0, 150, 192, 18]	출항하는 BLUE군 함대
+/scenario/cam08.afs	1	0	[194, 150, 190, 18]	RED군 대잠헬기 부대
+/scenario/cam08.afs	1	0	[0, 345, 192, 18]	BLUE군 대형 수송헬기
+/scenario/cam08.afs	1	0	[194, 345, 190, 18]	RED군 항공모함
+/scenario/cam08.afs	1	0	[388, 92, 34, 124]	눈 진창 속에서
+/scenario/cam09.afs	1	0	[0, 150, 192, 18]	BLUE군 기습 부대
+/scenario/cam09.afs	1	0	[194, 150, 190, 18]	RED군 69식 전차
+/scenario/cam09.afs	1	0	[0, 345, 192, 18]	BLUE군 자주포
+/scenario/cam09.afs	1	0	[194, 345, 190, 18]	RED군 수도 방위대
+/scenario/cam09.afs	1	0	[388, 98, 34, 126]	사막의 눈
+/scenario/cam10.afs	1	0	[0, 150, 192, 18]	BLUE군 자주포 차량
+/scenario/cam10.afs	1	0	[194, 150, 190, 18]	RED군 T-80 전차대
+/scenario/cam10.afs	1	0	[0, 345, 192, 18]	BLUE군 F-35A
+/scenario/cam10.afs	1	0	[194, 345, 190, 18]	RED군 국경 수비 부대
+/scenario/cam10.afs	1	0	[388, 98, 34, 126]	다섯 화구호
+/scenario/cam11.afs	1	0	[0, 150, 192, 18]	BLUE군 전투공격기 부대
+/scenario/cam11.afs	1	0	[194, 150, 190, 18]	RED군 T-80 전차대
+/scenario/cam11.afs	1	0	[0, 345, 192, 18]	YELLOW군 방위 전차 부대
+/scenario/cam11.afs	1	0	[194, 345, 190, 18]	RED군 전투공격기 부대
+/scenario/cam11.afs	1	0	[388, 65, 34, 191]	네덜란드
+/scenario/cam12.afs	1	0	[0, 150, 192, 18]	BLUE군 신형 공격헬기
+/scenario/cam12.afs	1	0	[194, 150, 190, 18]	RED군 대공포격 진지
+/scenario/cam12.afs	1	0	[0, 345, 192, 18]	BLUE군 대잠초계기
+/scenario/cam12.afs	1	0	[388, 54, 34, 219]	바스노르망디
+/scenario/cam13.afs	1	0	[0, 150, 192, 18]	행방불명된 합동 조사대
+/scenario/cam13.afs	1	0	[194, 150, 190, 18]	GREEN군 포격 진지
+/scenario/cam13.afs	1	0	[0, 345, 192, 18]	RED군 공격 차량 부대
+/scenario/cam13.afs	1	0	[194, 345, 190, 18]	GREEN군 주력전차
+/scenario/cam13.afs	1	0	[388, 51, 34, 224]	비엘코폴스카
+/scenario/cam14.afs	1	0	[0, 150, 192, 18]	대부호 사설군 공격대
+/scenario/cam14.afs	1	0	[194, 150, 190, 18]	석유왕 사설군 점령 부대
+/scenario/cam14.afs	1	0	[0, 345, 192, 18]	대부호 사설군 특수부대
+/scenario/cam14.afs	1	0	[194, 345, 190, 18]	석유왕 사설군 포격 진지
+/scenario/cam14.afs	1	0	[388, 0, 34, 376]	「닻을 올리는 출구」 작전
+/scenario/cam15.afs	1	0	[0, 150, 192, 18]	BLUE군 정찰 부대
+/scenario/cam15.afs	1	0	[194, 150, 190, 18]	RED군 포병진지
+/scenario/cam15.afs	1	0	[0, 345, 192, 18]	BLUE군 자주포
+/scenario/cam15.afs	1	0	[194, 345, 190, 18]	RED군 보병전투차
+/scenario/cam15.afs	1	0	[388, 0, 34, 376]	「닻을 올리는 입구」 작전
+/scenario/cam16.afs	1	0	[0, 150, 192, 18]	BLUE군 공격헬기 부대
+/scenario/cam16.afs	1	0	[194, 150, 190, 18]	RED군 포격 진지
+/scenario/cam16.afs	1	0	[0, 345, 192, 18]	국제연합 감찰단
+/scenario/cam16.afs	1	0	[194, 345, 190, 18]	RED군 구축전차
+/scenario/cam16.afs	1	0	[388, 25, 34, 272]	노크 온 백도어
+/scenario/cam17.afs	1	0	[0, 150, 192, 18]	BLUE군 수색대
+/scenario/cam17.afs	1	0	[194, 150, 190, 18]	RED군 자주포
+/scenario/cam17.afs	1	0	[0, 345, 192, 18]	쫓기는 BLUE군 특수부대
+/scenario/cam17.afs	1	0	[194, 345, 190, 18]	RED군 자주대공미사일
+/scenario/cam17.afs	1	0	[388, 105, 34, 114]	헤센
+/scenario/cam18.afs	1	0	[0, 150, 192, 18]	BLUE군 공격 함대
+/scenario/cam18.afs	1	0	[194, 150, 190, 18]	RED군 대잠헬기
+/scenario/cam18.afs	1	0	[0, 345, 192, 18]	BLUE군 상륙함
+/scenario/cam18.afs	1	0	[194, 345, 190, 18]	GREEN군 보급함
+/scenario/cam18.afs	1	0	[388, 63, 34, 200]	뵈머발트
+/scenario/sce01.afs	1	0	[0, 150, 192, 18]	BLUE군 자주포
+/scenario/sce01.afs	1	0	[194, 150, 190, 18]	RED군 정찰차량
+/scenario/sce01.afs	1	0	[0, 345, 192, 18]	BLUE군 주력전차
+/scenario/sce01.afs	1	0	[194, 345, 190, 18]	RED군 자주포
+/scenario/sce01.afs	1	0	[388, 98, 34, 128]	신병 훈련
+/scenario/sce02.afs	1	0	[0, 150, 192, 18]	BLUE군 진압 부대
+/scenario/sce02.afs	1	0	[194, 150, 190, 18]	RED군 공중기동보병
+/scenario/sce02.afs	1	0	[0, 345, 192, 18]	BLUE군 주력전차 부대
+/scenario/sce02.afs	1	0	[194, 345, 190, 18]	RED군 정찰 부대
+/scenario/sce02.afs	1	0	[388, 47, 34, 230]	적 거점을 제압하라
+/scenario/sce03.afs	1	0	[0, 150, 192, 18]	BLUE군 신병기 부대
+/scenario/sce03.afs	1	0	[194, 150, 190, 18]	RED군 메르카바 전차대
+/scenario/sce03.afs	1	0	[0, 345, 192, 18]	BLUE군 정찰기
+/scenario/sce03.afs	1	0	[194, 345, 190, 18]	RED군 침공 부대
+/scenario/sce03.afs	1	0	[388, 61, 34, 203]	전장으로 가는 긴 다리
+/scenario/sce04.afs	1	0	[0, 150, 192, 18]	YELLOW군 물자 반입 차량
+/scenario/sce04.afs	1	0	[194, 150, 190, 18]	RED군 전투공격기
+/scenario/sce04.afs	1	0	[0, 345, 192, 18]	BLUE군 대공 차량
+/scenario/sce04.afs	1	0	[194, 345, 190, 18]	RED군 공격헬기
+/scenario/sce04.afs	1	0	[388, 42, 34, 239]	저편의 적을 쳐라
+/scenario/sce05.afs	1	0	[0, 150, 192, 18]	BLUE군 포병진지
+/scenario/sce05.afs	1	0	[194, 150, 190, 18]	RED군 공장 제압 부대
+/scenario/sce05.afs	1	0	[0, 345, 192, 18]	BLUE군 정찰차량
+/scenario/sce05.afs	1	0	[194, 345, 190, 18]	RED군 기동보병
+/scenario/sce05.afs	1	0	[388, 83, 34, 159]	남국 자위대
+/scenario/sce06.afs	1	0	[0, 150, 192, 18]	BLUE군 대잠초계기
+/scenario/sce06.afs	1	0	[194, 150, 190, 18]	출항하는 RED군 잠수함
+/scenario/sce06.afs	1	0	[0, 345, 192, 18]	BLUE군 수송선
+/scenario/sce06.afs	1	0	[194, 345, 190, 18]	RED군 정찰기
+/scenario/sce06.afs	1	0	[388, 46, 34, 233]	수면 아래의 적에 맞서라
+/scenario/sce07.afs	1	0	[0, 150, 192, 18]	RED군 탄약 공장
+/scenario/sce07.afs	1	0	[194, 150, 190, 18]	YELLOW군 경전차
+/scenario/sce07.afs	1	0	[0, 345, 192, 18]	RED군 공격헬기
+/scenario/sce07.afs	1	0	[194, 345, 190, 18]	YELLOW군 보병
+/scenario/sce07.afs	1	0	[388, 86, 34, 153]	밀림의 요새
+/scenario/sce08.afs	1	0	[0, 150, 192, 18]	출항하는 BLUE군 함대
+/scenario/sce08.afs	1	0	[194, 150, 190, 18]	RED군 대잠헬기 부대
+/scenario/sce08.afs	1	0	[0, 345, 192, 18]	BLUE군 대형 수송헬기
+/scenario/sce08.afs	1	0	[194, 345, 190, 18]	RED군 항공모함
+/scenario/sce08.afs	1	0	[388, 1, 34, 323]	버밀리언 제도 공략 작전
+/scenario/sce09.afs	1	0	[0, 150, 192, 18]	BLUE군 기습 부대
+/scenario/sce09.afs	1	0	[194, 150, 190, 18]	RED군 69식 전차
+/scenario/sce09.afs	1	0	[0, 345, 192, 18]	BLUE군 자주포
+/scenario/sce09.afs	1	0	[194, 345, 190, 18]	RED군 수도 방위대
+/scenario/sce09.afs	1	0	[388, 89, 34, 146]	난류와 한류
+/scenario/sce10.afs	1	0	[0, 150, 192, 18]	BLUE군 자주포 차량
+/scenario/sce10.afs	1	0	[194, 150, 190, 18]	RED군 T-80 전차대
+/scenario/sce10.afs	1	0	[0, 345, 192, 18]	BLUE군 F-35A
+/scenario/sce10.afs	1	0	[194, 345, 190, 18]	RED군 국경 수비 부대
+/scenario/sce10.afs	1	0	[388, 99, 34, 127]	국경 분쟁
+/scenario/sce11.afs	1	0	[0, 150, 192, 18]	BLUE군 전투공격기 부대
+/scenario/sce11.afs	1	0	[194, 150, 190, 18]	RED군 T-80 전차대
+/scenario/sce11.afs	1	0	[0, 345, 192, 18]	YELLOW군 방위 전차 부대
+/scenario/sce11.afs	1	0	[194, 345, 190, 18]	RED군 전투공격기 부대
+/scenario/sce11.afs	1	0	[388, 85, 34, 154]	열사의 공방
+/scenario/sce12.afs	1	0	[0, 150, 192, 18]	BLUE군 신형 공격헬기
+/scenario/sce12.afs	1	0	[194, 150, 190, 18]	RED군 대공포격 진지
+/scenario/sce12.afs	1	0	[0, 345, 192, 18]	BLUE군 대잠초계기
+/scenario/sce12.afs	1	0	[388, 103, 34, 118]	바다의 괴물
+/scenario/sce13.afs	1	0	[0, 150, 192, 18]	행방불명된 합동 조사대
+/scenario/sce13.afs	1	0	[194, 150, 190, 18]	GREEN군 포격 진지
+/scenario/sce13.afs	1	0	[0, 345, 192, 18]	RED군 공격 차량 부대
+/scenario/sce13.afs	1	0	[194, 345, 190, 18]	GREEN군 주력전차
+/scenario/sce13.afs	1	0	[388, 79, 34, 167]	로스트 월드
+/scenario/sce14.afs	1	0	[0, 150, 192, 18]	대부호 사설군 공격대
+/scenario/sce14.afs	1	0	[194, 150, 190, 18]	석유왕 사설군 점령 부대
+/scenario/sce14.afs	1	0	[0, 345, 192, 18]	대부호 사설군 특수부대
+/scenario/sce14.afs	1	0	[194, 345, 190, 18]	석유왕 사설군 포격 진지
+/scenario/sce14.afs	1	0	[388, 59, 34, 207]	대부호와 석유왕
+/scenario/sce15.afs	1	0	[0, 150, 192, 18]	BLUE군 정찰 부대
+/scenario/sce15.afs	1	0	[194, 150, 190, 18]	RED군 포병진지
+/scenario/sce15.afs	1	0	[0, 345, 192, 18]	BLUE군 자주포
+/scenario/sce15.afs	1	0	[194, 345, 190, 18]	RED군 보병전투차
+/scenario/sce15.afs	1	0	[388, 104, 34, 116]	눈과 포탄
+/scenario/sce16.afs	1	0	[0, 150, 192, 18]	BLUE군 공격헬기 부대
+/scenario/sce16.afs	1	0	[194, 150, 190, 18]	RED군 포격 진지
+/scenario/sce16.afs	1	0	[0, 345, 192, 18]	국제연합 감찰단
+/scenario/sce16.afs	1	0	[194, 345, 190, 18]	RED군 구축전차
+/scenario/sce16.afs	1	0	[388, 0, 34, 376]	색적에 목숨 건 사나이들
+/scenario/sce17.afs	1	0	[0, 150, 192, 18]	BLUE군 수색대
+/scenario/sce17.afs	1	0	[194, 150, 190, 18]	RED군 자주포
+/scenario/sce17.afs	1	0	[0, 345, 192, 18]	쫓기는 BLUE군 특수부대
+/scenario/sce17.afs	1	0	[194, 345, 190, 18]	RED군 자주대공미사일
+/scenario/sce17.afs	1	0	[388, 47, 34, 230]	빙하로 사라진 장교
+/scenario/sce18.afs	1	0	[0, 150, 192, 18]	BLUE군 공격 함대
+/scenario/sce18.afs	1	0	[194, 150, 190, 18]	RED군 대잠헬기
+/scenario/sce18.afs	1	0	[0, 345, 192, 18]	BLUE군 상륙함
+/scenario/sce18.afs	1	0	[194, 345, 190, 18]	GREEN군 보급함
+/scenario/sce18.afs	1	0	[388, 31, 34, 263]	적 보급부대를 쳐라
+/scenario/sce19.afs	1	0	[0, 150, 192, 18]	BLUE군 특수부대
+/scenario/sce19.afs	1	0	[194, 150, 190, 18]	RED군 구축전차
+/scenario/sce19.afs	1	0	[0, 345, 192, 18]	반란군 정찰차량
+/scenario/sce19.afs	1	0	[194, 345, 190, 18]	RED군 자주포
+/scenario/sce19.afs	1	0	[388, 45, 34, 234]	크림슨 섬의 반란
+/scenario/sce20.afs	1	0	[0, 150, 192, 18]	BLUE군 수송함
+/scenario/sce20.afs	1	0	[194, 150, 190, 18]	RED군 보병전투차
+/scenario/sce20.afs	1	0	[0, 345, 192, 18]	BLUE군 정찰차량
+/scenario/sce20.afs	1	0	[194, 345, 190, 18]	RED군 해협 수비 함대
+/scenario/sce20.afs	1	0	[388, 0, 34, 376]	스칼렛 해협 돌파 작전
+/scenario/sce21.afs	1	0	[0, 150, 192, 18]	RED군 공수 부대
+/scenario/sce21.afs	1	0	[194, 150, 190, 18]	YELLOW군 수송헬기
+/scenario/sce21.afs	1	0	[0, 345, 192, 18]	RED군 정찰 부대
+/scenario/sce21.afs	1	0	[194, 345, 190, 18]	YELLOW군 공격헬기
+/scenario/sce21.afs	1	0	[388, 75, 34, 174]	노려진 소국
+/scenario/sce22.afs	1	0	[0, 150, 192, 18]	BLUE군 수송함
+/scenario/sce22.afs	1	0	[194, 150, 190, 18]	RED군 포격 진지
+/scenario/sce22.afs	1	0	[0, 345, 192, 18]	BLUE군 정찰기
+/scenario/sce22.afs	1	0	[194, 345, 190, 18]	출항하는 RED군 수비 함대
+/scenario/sce22.afs	1	0	[388, 48, 34, 229]	요새 도시를 공격하라
+/scenario/sce23.afs	1	0	[0, 150, 192, 18]	BLUE군 대잠헬기
+/scenario/sce23.afs	1	0	[194, 150, 190, 18]	YELLOW군 선행 상륙 부대
+/scenario/sce23.afs	1	0	[0, 345, 192, 18]	BLUE군 상륙함
+/scenario/sce23.afs	1	0	[194, 345, 190, 18]	RED군 레오파르트 2
+/scenario/sce23.afs	1	0	[388, 70, 34, 184]	물가의 결사부대
+/scenario/sce24.afs	1	0	[0, 150, 192, 18]	BLUE군 AC-130U
+/scenario/sce24.afs	1	0	[194, 150, 190, 18]	산중에 숨은 포병진지
+/scenario/sce24.afs	1	0	[0, 345, 192, 18]	YELLOW군 보병 부대
+/scenario/sce24.afs	1	0	[194, 345, 190, 18]	RED군 보병전투차
+/scenario/sce24.afs	1	0	[388, 129, 34, 66]	참호
+/scenario/sce25.afs	1	0	[0, 150, 192, 18]	BLUE군 침공 부대
+/scenario/sce25.afs	1	0	[194, 150, 190, 18]	혁명군 병사
+/scenario/sce25.afs	1	0	[0, 345, 192, 18]	YELLOW군 침공 부대
+/scenario/sce25.afs	1	0	[194, 345, 190, 18]	RED군 수도 방위대
+/scenario/sce25.afs	1	0	[388, 103, 34, 119]	혁명의 날
+/system/endparts.afs	0	0	[146, 2, 74, 42]	군이
+/system/endparts.afs	0	0	[226, 2, 96, 42]	군에게
+/system/endparts.afs	0	0	[146, 43, 240, 44]	승리했습니다.
+/system/endparts.afs	0	0	[2, 177, 420, 42]	제한 턴 수를 초과했습니다.
+/system/mapeditor.afs	0	1	[36, 5, 156, 26]	프리뷰 종료
+/system/mapeditor.afs	0	2	[58, 252, 22, 20]	방
+/system/mapeditor.afs	0	2	[8, 285, 42, 22]	시설
+/system/mapeditor.afs	0	3	[54, 47, 72, 19]	진영 설정
+/system/mapeditor.afs	0	3	[46, 82, 89, 20]	프리뷰
+/system/mapeditor.afs	0	3	[37, 117, 105, 19]	라인/ON
+/system/mapeditor.afs	0	3	[62, 153, 55, 19]	세이브
+/system/mapeditor.afs	0	3	[63, 188, 52, 19]	로드
+/system/mapeditor.afs	0	3	[36, 223, 108, 20]	에디터 종료
+/system/mapeditor.afs	0	6	[46, 3, 72, 19]	진영 설정
+/system/mapeditor.afs	0	6	[38, 28, 89, 20]	프리뷰
+/system/mapeditor.afs	0	6	[29, 53, 105, 19]	라인/ON
+/system/mapeditor.afs	0	6	[54, 79, 55, 19]	세이브
+/system/mapeditor.afs	0	6	[55, 104, 52, 19]	로드
+/system/mapeditor.afs	0	6	[28, 129, 108, 20]	에디터 종료
+/system/mapeditor.afs	0	6	[20, 153, 122, 19]	라인/OFF
+/system/mapeditor.afs	0	6	[20, 178, 122, 19]	라인/OFF
+/system/mapeditor.afs	0	7	[21, 3, 121, 20]	유저 맵
+/system/mapeditor.afs	0	7	[30, 28, 102, 20]	게임 맵
+/system/mapeditor.afs	0	8	[47, 3, 72, 19]	진영 설정
+/system/mapeditor.afs	0	8	[39, 28, 89, 20]	프리뷰
+/system/mapeditor.afs	0	8	[30, 53, 105, 19]	라인/ON
+/system/mapeditor.afs	0	8	[55, 79, 55, 19]	세이브
+/system/mapeditor.afs	0	8	[56, 104, 52, 19]	로드
+/system/mapeditor.afs	0	8	[29, 129, 108, 20]	에디터 종료
+/system/mapeditor.afs	0	9	[21, 3, 122, 19]	라인/OFF
+/system/mapeditor.afs	0	10	[21, 3, 122, 19]	라인/OFF
+/system/mapeditor.afs	0	15	[0, 0, 72, 16]	펜
+/system/mapeditor.afs	0	15	[0, 16, 72, 16]	라인
+/system/mapeditor.afs	0	15	[0, 32, 72, 16]	박스
+/system/mapeditor.afs	0	15	[0, 48, 72, 16]	페인트
+/system/mapeditor.afs	0	15	[0, 64, 72, 16]	복사
+/system/mapeditor.afs	0	15	[0, 80, 72, 16]	도로
+/system/mapeditor.afs	0	15	[0, 96, 72, 16]	하천
+/system/mapeditor.afs	0	15	[0, 112, 72, 16]	지우개
+/system/mapeditor.afs	0	17	[21, 4, 121, 20]	유저 맵
+/system/mapeditor.afs	0	17	[30, 29, 102, 20]	게임 맵
+/system/mapeditor.afs	0	18	[29, 39, 121, 20]	유저 맵
+/system/mapeditor.afs	0	18	[38, 74, 102, 20]	게임 맵
+/system/mapeditor.afs	0	19	[23, 9, 155, 23]	진영 상황 일람표
+/system/mapeditor.afs	0	19	[22, 47, 156, 23]	지형 효과 일람표
+/system/mapeditor.afs	0	19	[13, 85, 178, 25]	이동 타입 일람표
+/system/mapeditor.afs	0	19	[44, 125, 112, 23]	병기 일람표
+/system/mapeditor.afs	0	14	[1, 1, 70, 15]	녹 정유소
+/system/mapeditor.afs	0	14	[1, 17, 70, 15]	황 수도
+/system/mapeditor.afs	0	14	[1, 33, 70, 15]	황 도시
+/system/mapeditor.afs	0	14	[1, 49, 70, 15]	황 공장
+/system/mapeditor.afs	0	14	[1, 65, 70, 15]	황 공항
+/system/mapeditor.afs	0	14	[1, 81, 70, 15]	황 항구
+/system/mapeditor.afs	0	14	[1, 97, 70, 15]	황 정유소
+/system/mapeditor.afs	0	13	[1, 1, 68, 15]	빈칸
+/system/mapeditor.afs	0	13	[1, 17, 68, 15]	평지
+/system/mapeditor.afs	0	13	[1, 33, 68, 15]	사막
+/system/mapeditor.afs	0	13	[1, 49, 68, 15]	황무지
+/system/mapeditor.afs	0	13	[1, 65, 68, 15]	습지
+/system/mapeditor.afs	0	13	[1, 81, 68, 15]	숲
+/system/mapeditor.afs	0	13	[1, 97, 68, 15]	삼림
+/system/mapeditor.afs	0	13	[1, 113, 68, 15]	언덕
+/system/mapeditor.afs	0	13	[1, 129, 68, 15]	산
+/system/mapeditor.afs	0	13	[1, 145, 68, 15]	산악
+/system/mapeditor.afs	0	13	[1, 161, 68, 15]	다리
+/system/mapeditor.afs	0	13	[71, 1, 68, 15]	호수
+/system/mapeditor.afs	0	13	[71, 17, 68, 15]	여울
+/system/mapeditor.afs	0	13	[71, 33, 68, 15]	바다
+/system/mapeditor.afs	0	13	[71, 49, 68, 15]	심해
+/system/mapeditor.afs	0	13	[71, 65, 68, 15]	설원
+/system/mapeditor.afs	0	13	[71, 81, 68, 15]	눈숲
+/system/mapeditor.afs	0	13	[71, 97, 68, 15]	눈삼림
+/system/mapeditor.afs	0	13	[71, 113, 68, 15]	눈언덕
+/system/mapeditor.afs	0	13	[71, 129, 68, 15]	설산
+/system/mapeditor.afs	0	13	[71, 145, 68, 15]	눈산악
+/system/mapeditor.afs	0	13	[71, 161, 68, 15]	하천
+/system/mapeditor.afs	0	13	[142, 1, 68, 15]	다리
+/system/mapeditor.afs	0	13	[142, 17, 68, 15]	다리
+/system/mapeditor.afs	0	13	[142, 33, 68, 15]	빈칸
+/system/mapeditor.afs	0	13	[142, 49, 68, 15]	빈칸
+/system/mapeditor.afs	0	13	[142, 65, 68, 15]	빈칸
+/system/mapeditor.afs	0	13	[142, 81, 68, 15]	빈칸
+/system/mapeditor.afs	0	13	[142, 97, 68, 15]	빈칸
+/system/mapeditor.afs	0	13	[142, 113, 68, 15]	빈칸
+/system/mapeditor.afs	0	13	[142, 129, 68, 15]	빈칸
+/system/mapeditor.afs	0	13	[142, 145, 68, 15]	빈칸
+/system/mapeditor.afs	0	13	[142, 161, 68, 15]	중립 수도
+/system/mapeditor.afs	0	13	[212, 1, 68, 15]	중립 도시
+/system/mapeditor.afs	0	13	[212, 17, 68, 15]	중립 공장
+/system/mapeditor.afs	0	13	[212, 33, 68, 15]	중립 공항
+/system/mapeditor.afs	0	13	[212, 49, 68, 15]	중립 항구
+/system/mapeditor.afs	0	13	[212, 65, 68, 15]	중립 정유소
+/system/mapeditor.afs	0	13	[212, 81, 68, 15]	청 수도
+/system/mapeditor.afs	0	13	[212, 97, 68, 15]	청 도시
+/system/mapeditor.afs	0	13	[212, 113, 68, 15]	청 공장
+/system/mapeditor.afs	0	13	[212, 129, 68, 15]	청 공항
+/system/mapeditor.afs	0	13	[212, 145, 68, 15]	청 항구
+/system/mapeditor.afs	0	13	[212, 161, 68, 15]	청 정유소
+/system/mapeditor.afs	0	13	[283, 1, 68, 15]	적 수도
+/system/mapeditor.afs	0	13	[283, 17, 68, 15]	적 도시
+/system/mapeditor.afs	0	13	[283, 33, 68, 15]	적 공장
+/system/mapeditor.afs	0	13	[283, 49, 68, 15]	적 공항
+/system/mapeditor.afs	0	13	[283, 65, 68, 15]	적 항구
+/system/mapeditor.afs	0	13	[283, 81, 68, 15]	적 정유소
+/system/mapeditor.afs	0	13	[283, 97, 68, 15]	녹 수도
+/system/mapeditor.afs	0	13	[283, 113, 68, 15]	녹 도시
+/system/mapeditor.afs	0	13	[283, 129, 68, 15]	녹 공장
+/system/mapeditor.afs	0	13	[283, 145, 68, 15]	녹 공항
+/system/mapeditor.afs	0	13	[283, 161, 68, 15]	녹 항구
+/system/result.afs	0	0	[120, 186, 218, 56]	종합 평가
+/system/setting.afs	0	1	[25, 57, 110, 16]	이전 상태로
+/system/setting.afs	0	1	[47, 83, 62, 16]	종료
+/system/setting.afs	0	2	[0, 0, 72, 21]	스테레오
+/system/setting.afs	0	2	[0, 21, 72, 21]	모노럴
+/system/setting.afs	0	3	[0, 0, 72, 22]	수평
+/system/setting.afs	0	3	[0, 22, 72, 22]	수직
+/system/setting.afs	0	10	[24, 1, 156, 20]	사운드 모드
+/system/setting.afs	0	10	[24, 22, 156, 20]	MUSIC 볼륨
+/system/setting.afs	0	10	[24, 43, 156, 20]	SE 볼륨
+/system/setting.afs	0	10	[24, 64, 156, 20]	사운드 테스트
+/system/setting.afs	0	10	[24, 85, 156, 20]	버튼 설정
+/system/setting.afs	0	10	[24, 106, 156, 20]	진동
+/system/setting.afs	0	10	[24, 127, 156, 20]	감마값
+/system/setting.afs	0	10	[24, 148, 156, 20]	밝기
+/system/setting.afs	0	10	[24, 169, 156, 20]	콘트라스트
+/system/setting.afs	0	10	[24, 190, 156, 20]	위치
+/system/setting.afs	0	0	[35, 310, 111, 15]	이전 상태로
+/system/setting.afs	0	0	[57, 340, 63, 14]	종료
+/system/staff.afs	0	14	[140, 30, 304, 40]	주식회사 신기원사
+/system/staff.afs	0	13	[28, 30, 432, 40]	유한회사 하이퍼소닉
+/system/staff.afs	0	13	[236, 82, 220, 38]	고다마  사토미
+/system/staff.afs	0	13	[131, 139, 322, 37]	야마모토  히로후미
+/system/system.afs	1	23	[98, 16, 120, 26]	부대 저장
+/system/system.afs	1	23	[23, 62, 56, 16]	편성수:
+/system/system.afs	1	23	[118, 62, 55, 16]	연료:
+/system/system.afs	1	23	[248, 62, 56, 16]	가격:
+/system/system.afs	1	23	[23, 78, 56, 16]	내구도:
+/system/system.afs	1	23	[118, 78, 55, 16]	이동력:
+/system/system.afs	1	47	[335, 20, 110, 28]	무장 교체
+/system/system.afs	1	47	[211, 79, 50, 18]	연료:
+/system/system.afs	1	47	[304, 79, 54, 18]	이동력:
+/system/system.afs	1	47	[431, 79, 106, 18]	ECM 회피력:
+/system/system.afs	1	28	[0, 2, 112, 24]	수도 점령
+/system/system.afs	1	28	[0, 26, 112, 24]	도시 점령
+/system/system.afs	1	28	[0, 50, 112, 24]	공장 점령
+/system/system.afs	1	28	[0, 74, 112, 24]	공항 점령
+/system/system.afs	1	28	[0, 98, 112, 24]	항구 점령
+/system/system.afs	1	28	[0, 122, 112, 24]	정유소 점령
+/system/system.afs	1	43	[4, 2, 104, 24]	공격 부대
+/system/system.afs	1	43	[2, 30, 108, 24]	피공격 부대
+/system/system.afs	1	41	[3, 20, 14, 14]	방
+/system/system.afs	1	41	[3, 37, 14, 14]	공
+/system/system.afs	1	41	[3, 54, 14, 14]	전
+/system/system.afs	1	12	[3, 2, 14, 13]	전
+/system/system.afs	1	12	[3, 18, 14, 13]	고
+/system/system.afs	1	12	[3, 35, 14, 13]	중
+/system/system.afs	1	12	[3, 52, 14, 13]	저
+/system/system.afs	1	12	[3, 68, 14, 13]	지
+/system/system.afs	1	12	[3, 84, 14, 13]	해
+/system/system.afs	1	12	[3, 101, 14, 13]	심
+/system/system.afs	1	20	[3, 3, 44, 16]	전체
+/system/system.afs	1	20	[3, 25, 44, 16]	고공
+/system/system.afs	1	20	[3, 47, 44, 16]	중공
+/system/system.afs	1	20	[3, 69, 44, 16]	저공
+/system/system.afs	1	20	[3, 91, 44, 16]	지상
+/system/system.afs	1	20	[3, 113, 44, 16]	해상
+/system/system.afs	1	20	[3, 135, 44, 16]	해중
+/system/system.afs	1	20	[3, 157, 44, 16]	불명
+/system/system.afs	1	29	[50, 4, 70, 20]	합류 결정
+/system/system.afs	1	29	[160, 4, 108, 20]	상대 쪽으로 이동
+/system/system.afs	1	29	[305, 4, 140, 20]	대상 부대 변경
+/system/system.afs	1	29	[468, 4, 80, 20]	취소
+/system/system.afs	1	30	[19, 20, 56, 18]	합류원
+/system/system.afs	1	30	[489, 20, 57, 18]	합류처
+/system/system.afs	1	49	[40, 5, 74, 18]	장비 결정
+/system/system.afs	1	49	[177, 5, 74, 18]	병기 상세
+/system/system.afs	1	49	[309, 5, 84, 18]	취소
+/system/system.afs	1	4	[16, 3, 58, 16]	장비 선택
+/system/system.afs	1	1	[14, 14, 118, 17]	무기 성능
+/system/system.afs	1	1	[243, 3, 54, 17]	명중률
+/system/system.afs	1	1	[422, 3, 76, 17]	사정거리
+/system/system.afs	1	1	[152, 24, 32, 16]	화력
+/system/system.afs	1	1	[194, 24, 16, 15]	항
+/system/system.afs	1	1	[221, 24, 16, 15]	헬
+/system/system.afs	1	1	[248, 24, 16, 15]	차
+/system/system.afs	1	1	[275, 24, 16, 15]	병
+/system/system.afs	1	1	[302, 24, 16, 15]	함
+/system/system.afs	1	1	[329, 24, 16, 15]	잠
+/system/system.afs	1	1	[362, 24, 16, 15]	고
+/system/system.afs	1	1	[389, 24, 16, 15]	중
+/system/system.afs	1	1	[416, 24, 16, 15]	저
+/system/system.afs	1	1	[443, 24, 16, 15]	지
+/system/system.afs	1	1	[470, 24, 16, 15]	해
+/system/system.afs	1	1	[497, 24, 16, 15]	심
+/system/system.afs	1	1	[527, 24, 30, 15]	계층
+/system/system.afs	1	31	[72, 6, 38, 14]	연료:
+/system/system.afs	1	46	[16, 65, 32, 17]	화력
+/system/system.afs	1	46	[118, 65, 50, 17]	명중률
+/system/system.afs	1	46	[70, 87, 19, 15]	연
+/system/system.afs	1	46	[72, 270, 32, 17]	화력
+/system/system.afs	1	46	[174, 270, 50, 17]	명중률
+/system/system.afs	1	46	[127, 292, 17, 17]	연
+/system/system.afs	3	26	[16, 3, 120, 19]	화면 표시 설정
+/system/system.afs	3	26	[16, 28, 120, 19]	시스템 설정
+/system/system.afs	3	26	[16, 53, 120, 19]	사운드 설정
+/system/system.afs	3	26	[16, 78, 120, 19]	이전 상태로
+/system/system.afs	3	26	[16, 103, 120, 19]	종료
+/system/system.afs	3	28	[22, 5, 112, 20]	최대 턴 수
+/system/system.afs	3	28	[22, 34, 112, 20]	난이도
+/system/system.afs	3	28	[22, 63, 112, 20]	맵 이름
+/system/system.afs	3	31	[22, 5, 112, 20]	최대 턴 수
+/system/system.afs	3	31	[22, 34, 112, 20]	난이도
+/system/system.afs	3	31	[22, 63, 112, 20]	맵 이름
+/system/system.afs	3	32	[20, 3, 112, 19]	최대 턴 수
+/system/system.afs	3	32	[20, 27, 112, 19]	난이도
+/system/system.afs	3	32	[20, 51, 112, 19]	맵 이름
+/system/system.afs	3	33	[5, 4, 72, 18]	난이도
+/system/system.afs	3	33	[5, 88, 92, 18]	플레이 가능
+/system/system.afs	3	33	[3, 107, 94, 20]	턴 수
+/system/system.afs	3	60	[16, 3, 124, 19]	참전 진영
+/system/system.afs	3	60	[16, 28, 124, 19]	생산 타입국
+/system/system.afs	3	60	[16, 53, 124, 19]	군사 비용
+/system/system.afs	3	60	[16, 78, 124, 19]	비축 연료
+/system/system.afs	3	60	[16, 103, 124, 19]	동맹 진영
+/system/system.afs	3	60	[16, 128, 124, 19]	초기 설정으로
+/system/system.afs	3	60	[16, 153, 124, 19]	설정 종료
+/system/system.afs	3	36	[0, 22, 72, 22]	효과음
+/system/system.afs	3	36	[0, 44, 72, 22]	차임
+/system/system.afs	3	40	[0, 0, 152, 22]	차례 시 수도로 복귀
+/system/system.afs	3	40	[0, 22, 152, 22]	현재 위치를 우선
+/system/system.afs	3	41	[0, 0, 136, 22]	유닛 정보
+/system/system.afs	3	41	[0, 22, 136, 22]	헥스 라인
+/system/system.afs	3	41	[0, 44, 136, 22]	맵 이펙트
+/system/system.afs	3	41	[0, 66, 136, 22]	맵 커서
+/system/system.afs	3	42	[0, 0, 88, 22]	아군기 손해수
+/system/system.afs	3	42	[0, 22, 88, 22]	적기 격파수
+/system/system.afs	3	42	[0, 44, 88, 22]	항공 부대
+/system/system.afs	3	42	[0, 66, 88, 22]	육상 부대
+/system/system.afs	3	42	[0, 88, 88, 22]	함선
+/system/system.afs	3	43	[0, 0, 136, 22]	아군 진영만 표시
+/system/system.afs	3	44	[0, 0, 48, 22]	승패:
+/system/system.afs	3	44	[70, 0, 30, 22]	승
+/system/system.afs	3	44	[120, 0, 28, 22]	패
+/system/system.afs	3	48	[0, 0, 152, 22]	컴퓨터 레벨
+/system/system.afs	3	48	[0, 22, 152, 22]	전투 애니메이션
+/system/system.afs	3	49	[0, 0, 120, 22]	반격 무기 선택
+/system/system.afs	3	49	[0, 22, 120, 22]	보급/보충 방법
+/system/system.afs	3	49	[0, 44, 120, 22]	진동 기능
+/system/system.afs	3	49	[0, 66, 120, 22]	버튼 확장 기능
+/system/system.afs	3	50	[0, 22, 120, 22]	리얼 파이트
+/system/system.afs	3	50	[0, 44, 120, 22]	매번 묻기
+/system/system.afs	3	51	[0, 1, 120, 12]	"PlayStation 2" 전용
+/system/system.afs	3	51	[0, 13, 120, 12]	메모리 카드(8MB)
+/system/system.afs	3	52	[0, 0, 116, 22]	최단 턴 수:
+/system/system.afs	3	52	[0, 24, 116, 22]	생산수/전멸수
+/system/system.afs	3	53	[0, 44, 72, 22]	간이 전투
+/system/system.afs	3	54	[0, 0, 88, 22]	유닛명
+/system/system.afs	3	54	[0, 22, 88, 22]	편성 기수
+/system/system.afs	3	54	[0, 44, 88, 22]	수송 탑재
+/system/system.afs	3	54	[0, 66, 88, 22]	고도 계층
+/system/system.afs	3	54	[0, 88, 88, 22]	행동 종료
+/system/system.afs	3	54	[0, 110, 88, 22]	진영명
+/system/system.afs	3	54	[0, 132, 88, 22]	전투 화면
+/system/system.afs	3	55	[0, 0, 88, 22]	전 진영 표시
+/system/system.afs	3	55	[0, 22, 88, 22]	표시 안 함
+/system/system.afs	3	56	[0, 0, 40, 22]	자동
+/system/system.afs	3	56	[0, 22, 40, 22]	수동
+/system/system.afs	3	57	[0, 0, 40, 22]	자동
+/system/system.afs	3	57	[0, 22, 40, 22]	수동
+/system/system.afs	3	58	[0, 0, 40, 22]	있음
+/system/system.afs	3	58	[0, 22, 40, 22]	없음
+/system/system.afs	3	59	[0, 0, 40, 22]	있음
+/system/system.afs	3	59	[0, 22, 40, 22]	없음
+/system/system.afs	3	1	[391, 91, 112, 19]	담당 진영
+/system/system.afs	3	1	[391, 112, 112, 19]	생산 타입국
+/system/system.afs	3	1	[391, 133, 112, 19]	군사 비용
+/system/system.afs	3	1	[391, 154, 112, 19]	비축 연료
+/system/system.afs	3	1	[391, 175, 112, 19]	동맹 진영
+/system/system.afs	3	1	[391, 196, 112, 19]	턴 수
+/system/system.afs	3	1	[33, 306, 82, 20]	합계 :
+/system/system.afs	3	1	[33, 332, 82, 20]	빈 용량 :
+/system/system.afs	3	2	[26, 87, 120, 17]	화면 표시 설정
+/system/system.afs	3	2	[26, 117, 120, 17]	시스템 설정
+/system/system.afs	3	2	[26, 147, 120, 17]	사운드 설정
+/system/system.afs	3	2	[26, 308, 120, 17]	이전 상태로
+/system/system.afs	3	2	[26, 338, 120, 17]	종료
+/system/system.afs	3	3	[26, 87, 120, 17]	참전 진영
+/system/system.afs	3	3	[26, 117, 120, 17]	생산 타입국
+/system/system.afs	3	3	[26, 147, 120, 17]	군사 비용
+/system/system.afs	3	3	[26, 177, 120, 17]	비축 연료
+/system/system.afs	3	3	[26, 207, 120, 17]	동맹 진영
+/system/system.afs	3	3	[26, 308, 120, 17]	초기 설정으로
+/system/system.afs	3	3	[26, 338, 120, 17]	설정 종료
+/system/system.afs	3	4	[34, 213, 82, 16]	슬롯 1
+/system/system.afs	3	4	[34, 299, 82, 16]	슬롯 2
+/system/system.afs	3	78	[96, 24, 104, 20]	세이브 데이터
+/system/system.afs	3	79	[6, 2, 120, 22]	맵 데이터
+/system/system.afs	3	81	[128, 0, 124, 20]	세이브 데이터
+/system/system.afs	3	81	[88, 40, 60, 17]	빈 용량
+/system/system.afs	3	30	[8, 46, 80, 20]	합계 :
+/system/system.afs	3	30	[8, 68, 80, 21]	빈 용량 :
+/system/system.afs	12	18	[1, 0, 67, 17]	빈칸
+/system/system.afs	12	18	[1, 17, 67, 17]	평지
+/system/system.afs	12	18	[1, 34, 67, 17]	사막
+/system/system.afs	12	18	[1, 51, 67, 17]	황무지
+/system/system.afs	12	18	[1, 69, 67, 17]	습지
+/system/system.afs	12	18	[1, 86, 67, 17]	숲
+/system/system.afs	12	18	[1, 103, 67, 17]	삼림
+/system/system.afs	12	18	[1, 120, 67, 17]	언덕
+/system/system.afs	12	18	[1, 137, 67, 17]	산
+/system/system.afs	12	18	[1, 154, 67, 17]	산악
+/system/system.afs	12	18	[1, 172, 67, 17]	다리
+/system/system.afs	12	18	[1, 189, 67, 17]	호수
+/system/system.afs	12	18	[1, 206, 67, 17]	여울
+/system/system.afs	12	18	[1, 223, 67, 17]	바다
+/system/system.afs	12	18	[1, 240, 67, 17]	심해
+/system/system.afs	12	18	[1, 257, 67, 17]	설원
+/system/system.afs	12	18	[1, 274, 67, 17]	눈숲
+/system/system.afs	12	18	[1, 292, 67, 17]	눈삼림
+/system/system.afs	12	18	[1, 309, 67, 17]	눈언덕
+/system/system.afs	12	18	[1, 326, 67, 17]	설산
+/system/system.afs	12	18	[1, 343, 67, 17]	눈산악
+/system/system.afs	12	18	[70, 0, 67, 17]	하천
+/system/system.afs	12	18	[70, 17, 67, 17]	다리
+/system/system.afs	12	18	[70, 34, 67, 17]	다리
+/system/system.afs	12	18	[70, 51, 67, 17]	빈칸
+/system/system.afs	12	18	[70, 69, 67, 17]	빈칸
+/system/system.afs	12	18	[70, 86, 67, 17]	빈칸
+/system/system.afs	12	18	[70, 103, 67, 17]	빈칸
+/system/system.afs	12	18	[70, 120, 67, 17]	빈칸
+/system/system.afs	12	18	[70, 137, 67, 17]	빈칸
+/system/system.afs	12	18	[70, 154, 67, 17]	빈칸
+/system/system.afs	12	18	[70, 172, 67, 17]	빈칸
+/system/system.afs	12	18	[70, 189, 67, 17]	중립 수도
+/system/system.afs	12	18	[70, 206, 67, 17]	중립 도시
+/system/system.afs	12	18	[70, 223, 67, 17]	중립 공장
+/system/system.afs	12	18	[70, 240, 67, 17]	중립 공항
+/system/system.afs	12	18	[70, 257, 67, 17]	중립 항구
+/system/system.afs	12	18	[70, 274, 67, 17]	중립 정유소
+/system/system.afs	12	18	[70, 292, 67, 17]	청 수도
+/system/system.afs	12	18	[70, 309, 67, 17]	청 도시
+/system/system.afs	12	18	[70, 326, 67, 17]	청 공장
+/system/system.afs	12	18	[70, 343, 67, 17]	청 공항
+/system/system.afs	12	18	[139, 0, 67, 17]	청 항구
+/system/system.afs	12	18	[139, 17, 67, 17]	청 정유소
+/system/system.afs	12	18	[139, 34, 67, 17]	적 수도
+/system/system.afs	12	18	[139, 51, 67, 17]	적 도시
+/system/system.afs	12	18	[139, 69, 67, 17]	적 공장
+/system/system.afs	12	18	[139, 86, 67, 17]	적 공항
+/system/system.afs	12	18	[139, 103, 67, 17]	적 항구
+/system/system.afs	12	18	[139, 120, 67, 17]	적 정유소
+/system/system.afs	12	18	[139, 137, 67, 17]	녹 수도
+/system/system.afs	12	18	[139, 154, 67, 17]	녹 도시
+/system/system.afs	12	18	[139, 172, 67, 17]	녹 공장
+/system/system.afs	12	18	[139, 189, 67, 17]	녹 공항
+/system/system.afs	12	18	[139, 206, 67, 17]	녹 항구
+/system/system.afs	12	18	[139, 223, 67, 17]	녹 정유소
+/system/system.afs	12	18	[139, 240, 67, 17]	황 수도
+/system/system.afs	12	18	[139, 257, 67, 17]	황 도시
+/system/system.afs	12	18	[139, 274, 67, 17]	황 공장
+/system/system.afs	12	18	[139, 292, 67, 17]	황 공항
+/system/system.afs	12	18	[139, 309, 67, 17]	황 항구
+/system/system.afs	12	18	[139, 326, 67, 17]	황 정유소
+/system/system.afs	12	0	[48, 6, 38, 17]	자금
+/system/system.afs	12	0	[103, 6, 37, 17]	연료
+/system/system.afs	12	0	[158, 6, 39, 17]	도시
+/system/system.afs	12	1	[170, 22, 16, 15]	전
+/system/system.afs	12	1	[170, 37, 16, 15]	고
+/system/system.afs	12	1	[170, 52, 16, 15]	중
+/system/system.afs	12	1	[170, 67, 16, 15]	저
+/system/system.afs	12	1	[170, 82, 16, 15]	지
+/system/system.afs	12	1	[170, 97, 16, 15]	해
+/system/system.afs	12	1	[170, 112, 16, 15]	심
+/system/system.afs	12	2	[40, 47, 56, 16]	방어율
+/system/system.afs	12	2	[58, 82, 28, 16]	고공
+/system/system.afs	12	2	[98, 82, 28, 16]	중공
+/system/system.afs	12	2	[138, 82, 28, 16]	저공
+/system/system.afs	12	2	[79, 116, 24, 16]	지상
+/system/system.afs	12	2	[118, 116, 24, 16]	해상
+/system/system.afs	12	2	[156, 116, 26, 16]	해중
+/system/system.afs	12	21	[197, 67, 40, 16]	탑승
+/system/system.afs	12	21	[197, 91, 40, 16]	방해
+/system/system.afs	12	21	[82, 112, 18, 16]	연
+/system/system.afs	12	22	[3, 2, 44, 19]	전체
+/system/system.afs	12	22	[3, 24, 44, 19]	고공
+/system/system.afs	12	22	[3, 46, 44, 19]	중공
+/system/system.afs	12	22	[3, 68, 44, 19]	저공
+/system/system.afs	12	22	[3, 90, 44, 19]	지상
+/system/system.afs	12	22	[3, 112, 44, 19]	해상
+/system/system.afs	12	22	[3, 134, 44, 19]	해중
+/system/system.afs	12	23	[2, 20, 14, 14]	방
+/system/system.afs	12	23	[2, 37, 14, 14]	공
+/system/system.afs	12	23	[2, 54, 14, 14]	전
+/system/system.afs	12	25	[3, 2, 42, 16]	탑승
+/system/system.afs	12	26	[3, 2, 42, 16]	방해
+/system/system.afs	13	0	[54, 5, 150, 22]	부대 일람표
+/system/system.afs	13	0	[54, 38, 150, 22]	지형 효과 일람표
+/system/system.afs	13	0	[54, 71, 150, 22]	이동 타입 일람표
+/system/system.afs	13	0	[54, 104, 150, 22]	병기 일람표
+/system/system.afs	13	0	[54, 137, 150, 22]	진영 상황 일람표
+/system/system.afs	13	0	[54, 170, 150, 22]	아군 시설 일람표
+/system/system.afs	13	0	[54, 203, 150, 22]	색적 범위 변경
+/system/system.afs	13	0	[54, 236, 150, 22]	시점 리셋
+/system/system.afs	13	0	[54, 269, 150, 22]	수도로 이동
+/system/system.afs	13	0	[54, 302, 150, 22]	전체 보급
+/system/system.afs	13	0	[54, 335, 150, 22]	전체 행군
+/system/system.afs	13	0	[310, 5, 150, 22]	부대 일람표
+/system/system.afs	13	0	[310, 38, 150, 22]	지형 효과 일람표
+/system/system.afs	13	0	[310, 71, 150, 22]	이동 타입 일람표
+/system/system.afs	13	0	[310, 104, 150, 22]	병기 일람표
+/system/system.afs	13	0	[310, 137, 150, 22]	진영 상황 일람표
+/system/system.afs	13	0	[310, 170, 150, 22]	아군 시설 일람표
+/system/system.afs	13	0	[310, 203, 150, 22]	색적 범위 변경
+/system/system.afs	13	0	[310, 236, 150, 22]	시점 리셋
+/system/system.afs	13	0	[310, 269, 150, 22]	수도로 이동
+/system/system.afs	13	0	[310, 302, 150, 22]	전체 보급
+/system/system.afs	13	0	[310, 335, 150, 22]	전체 행군
+/system/system.afs	14	0	[292, 14, 205, 34]	지형 효과 일람표
+/system/system.afs	14	0	[292, 84, 205, 32]	진영 상황 일람표
+/system/system.afs	14	0	[285, 151, 215, 34]	이동 타입 일람표
+/system/system.afs	14	0	[312, 223, 70, 28]	생산
+/system/system.afs	14	0	[276, 258, 48, 20]	자금:
+/system/system.afs	14	0	[418, 258, 46, 20]	부대:
+/system/system.afs	14	0	[262, 279, 46, 20]	연료:
+/system/system.afs	14	0	[401, 279, 64, 20]	보유수:
+/system/system.afs	14	0	[32, 278, 21, 16]	항
+/system/system.afs	14	0	[58, 278, 21, 16]	헬
+/system/system.afs	14	0	[87, 278, 21, 16]	차
+/system/system.afs	14	0	[115, 278, 21, 16]	보
+/system/system.afs	14	0	[142, 278, 21, 16]	함
+/system/system.afs	14	0	[169, 278, 21, 16]	잠
+/system/system.afs	14	21	[310, 30, 195, 32]	아군 시설 일람표
+/system/system.afs	14	21	[36, 62, 40, 20]	보고
+/system/system.afs	14	21	[436, 80, 34, 20]	표시
+/system/system.afs	14	21	[325, 138, 155, 32]	병기 일람표
+/system/system.afs	14	21	[216, 182, 62, 18]	편성수:
+/system/system.afs	14	21	[312, 182, 60, 18]	연료:
+/system/system.afs	14	21	[216, 201, 62, 18]	내구도:
+/system/system.afs	14	21	[312, 201, 58, 18]	이동력:
+/system/system.afs	14	21	[436, 190, 34, 20]	표시
+/system/system.afs	14	21	[325, 246, 155, 32]	부대 일람표
+/system/system.afs	14	21	[276, 297, 36, 18]	부대
+/system/system.afs	14	21	[436, 298, 34, 20]	표시
+/system/system.afs	14	21	[32, 305, 21, 16]	항
+/system/system.afs	14	21	[58, 305, 21, 16]	헬
+/system/system.afs	14	21	[87, 305, 21, 16]	차
+/system/system.afs	14	21	[115, 305, 21, 16]	보
+/system/system.afs	14	21	[142, 305, 21, 16]	함
+/system/system.afs	14	21	[169, 305, 21, 16]	잠
+/system/system.afs	14	1	[50, 7, 70, 18]	화면 확인
+/system/system.afs	14	1	[148, 7, 70, 18]	무장 정보
+/system/system.afs	14	1	[245, 7, 70, 18]	정렬 변경
+/system/system.afs	14	1	[50, 34, 70, 18]	부대 선택
+/system/system.afs	14	1	[148, 34, 70, 18]	병기 상세
+/system/system.afs	14	1	[245, 34, 70, 18]	취소
+/system/system.afs	14	6	[2, 2, 56, 28]	배치
+/system/system.afs	14	26	[19, 0, 16, 16]	방
+/system/system.afs	14	26	[37, 0, 16, 16]	공
+/system/system.afs	14	26	[55, 0, 16, 16]	전
+/system/system.afs	14	27	[1, 0, 17, 16]	항
+/system/system.afs	14	27	[20, 0, 17, 16]	헬
+/system/system.afs	14	27	[40, 0, 17, 16]	차
+/system/system.afs	14	27	[59, 0, 17, 16]	병
+/system/system.afs	14	27	[78, 0, 17, 16]	함
+/system/system.afs	14	27	[98, 0, 17, 16]	잠
+/system/system.afs	14	29	[1, 0, 16, 16]	인
+/system/system.afs	14	29	[19, 0, 16, 16]	이
+/system/system.afs	14	29	[38, 0, 16, 16]	공
+/system/system.afs	14	29	[57, 0, 16, 16]	방
+/system/system.afs	14	29	[75, 0, 16, 16]	미
+/system/system.afs	14	29	[93, 0, 16, 16]	사
+/system/system.afs	14	29	[112, 0, 35, 16]	메가
+/system/system.afs	14	30	[1, 0, 17, 16]	고
+/system/system.afs	14	30	[20, 0, 17, 16]	중
+/system/system.afs	14	30	[38, 0, 17, 16]	저
+/system/system.afs	14	31	[1, 0, 16, 16]	지
+/system/system.afs	14	31	[19, 0, 16, 16]	해
+/system/system.afs	14	31	[37, 0, 16, 16]	심
+/system/system.afs	14	31	[55, 0, 36, 16]	계층
+/system/system.afs	14	37	[1, 0, 30, 16]	고공
+/system/system.afs	14	82	[1, 0, 19, 16]	시
+/system/system.afs	14	82	[22, 0, 19, 16]	폭
+/system/system.afs	14	82	[44, 0, 19, 16]	요
+/system/system.afs	14	15	[0, 48, 40, 16]	건재
+/system/system.afs	14	15	[0, 64, 40, 16]	멸망
+/system/system.afs	14	44	[0, 1, 52, 18]	시설순
+/system/system.afs	14	44	[0, 19, 52, 18]	이름순
+/system/system.afs	14	44	[0, 37, 52, 18]	종류순
+/system/system.afs	14	50	[0, 0, 116, 19]	면적 비율(%)
+/system/system.afs	14	50	[0, 19, 116, 19]	방어력(%)
+/system/system.afs	14	54	[3, 39, 38, 14]	착륙
+/system/system.afs	14	54	[65, 5, 38, 13]	항공
+/system/system.afs	14	54	[65, 53, 38, 13]	헬기
+/system/system.afs	14	54	[65, 77, 38, 13]	공수
+/system/system.afs	14	62	[38, 4, 90, 20]	부대 선택
+/system/system.afs	14	62	[38, 33, 90, 20]	병기 상세
+/system/system.afs	14	62	[38, 62, 90, 20]	정렬 변경
+/system/system.afs	14	62	[38, 91, 90, 20]	취소
+/system/system.afs	14	62	[33, 121, 90, 18]	시설로 이동
+/system/system.afs	14	62	[38, 149, 90, 20]	병기 상세
+/system/system.afs	14	65	[0, 1, 48, 17]	가격:
+/system/system.afs	14	65	[63, 1, 66, 17]	병종:
+/system/system.afs	14	65	[0, 19, 48, 17]	연료:
+/system/system.afs	14	65	[63, 19, 66, 17]	편성수:
+/system/system.afs	14	65	[0, 37, 48, 17]	이동력:
+/system/system.afs	14	65	[63, 37, 66, 17]	탑승:
+/system/system.afs	14	65	[63, 55, 66, 17]	내구도:
+/system/system.afs	14	72	[0, 1, 48, 17]	가격
+/system/system.afs	14	72	[50, 1, 80, 17]	병종:
+/system/system.afs	14	72	[0, 18, 48, 17]	편성수
+/system/system.afs	14	72	[50, 18, 82, 17]	통상 이동력
+/system/system.afs	14	72	[0, 35, 48, 17]	내구도
+/system/system.afs	14	72	[50, 35, 82, 17]	고속 이동력
+/system/system.afs	14	72	[0, 52, 48, 16]	연료
+/system/system.afs	14	72	[50, 52, 82, 16]	ECM 회피력
+/system/system.afs	14	75	[0, 1, 72, 17]	현존 부대
+/system/system.afs	14	75	[0, 18, 72, 17]	보존 부대
+/system/system.afs	14	64	[0, 0, 64, 16]	시설
+/system/system.afs	14	64	[0, 16, 64, 16]	자금
+/system/system.afs	14	64	[0, 32, 64, 16]	연료
+/system/system.afs	14	64	[0, 48, 64, 16]	위험도
+/system/system.afs	14	64	[0, 64, 64, 16]	주둔 부대
+/system/system.afs	14	13	[4, 4, 24, 33]	도로
+/system/system.afs	14	13	[30, 4, 24, 33]	다리
+/system/system.afs	14	13	[57, 4, 24, 33]	평지
+/system/system.afs	14	13	[83, 4, 24, 33]	사막
+/system/system.afs	14	13	[109, 4, 24, 33]	황무지
+/system/system.afs	14	13	[136, 4, 24, 33]	습지
+/system/system.afs	14	13	[162, 4, 24, 33]	숲
+/system/system.afs	14	13	[188, 4, 24, 33]	삼림
+/system/system.afs	14	13	[214, 4, 24, 33]	언덕
+/system/system.afs	14	13	[241, 4, 24, 33]	산
+/system/system.afs	14	13	[267, 4, 24, 33]	산악
+/system/system.afs	14	13	[293, 4, 24, 33]	하천
+/system/system.afs	14	13	[320, 4, 24, 33]	호수
+/system/system.afs	14	13	[346, 4, 24, 33]	여울
+/system/system.afs	14	13	[4, 44, 24, 33]	바다
+/system/system.afs	14	13	[30, 44, 24, 33]	심해
+/system/system.afs	14	13	[57, 44, 24, 33]	설원
+/system/system.afs	14	13	[83, 44, 24, 33]	눈숲
+/system/system.afs	14	13	[109, 44, 24, 33]	눈삼림
+/system/system.afs	14	13	[136, 44, 24, 33]	눈언덕
+/system/system.afs	14	13	[162, 44, 24, 33]	설산
+/system/system.afs	14	13	[188, 44, 24, 33]	눈산악
+/system/system.afs	14	13	[214, 44, 24, 33]	수도
+/system/system.afs	14	13	[241, 44, 24, 33]	도시
+/system/system.afs	14	13	[267, 44, 24, 33]	공장
+/system/system.afs	14	13	[293, 44, 24, 33]	공항
+/system/system.afs	14	13	[320, 44, 24, 33]	항구
+/system/system.afs	14	13	[346, 44, 24, 33]	정유소
+/system/system.afs	14	63	[0, 0, 48, 16]	병기명
+/system/system.afs	14	63	[0, 16, 48, 16]	편성
+/system/system.afs	14	63	[0, 32, 48, 16]	연료
+/system/system.afs	14	63	[0, 64, 48, 16]	상태
+/system/system.afs	14	63	[0, 96, 48, 16]	종별
+/system/system.afs	14	63	[0, 112, 48, 16]	병기명
+/system/system.afs	14	63	[0, 128, 48, 16]	가격
+/system/system.afs	14	63	[0, 144, 48, 16]	생산
+/system/system.afs	14	66	[0, 0, 48, 16]	이름순
+/system/system.afs	14	66	[0, 16, 48, 16]	종류순
+/system/system.afs	14	66	[0, 32, 48, 16]	편성순
+/system/system.afs	14	66	[0, 48, 48, 16]	연료순
+/system/system.afs	14	66	[0, 64, 48, 16]	Lv순
+/system/system.afs	14	66	[0, 80, 48, 16]	계층순
+/system/system.afs	14	66	[0, 96, 48, 16]	상태순
+/system/system.afs	14	66	[0, 112, 48, 16]	종별순
+/system/system.afs	14	66	[0, 128, 48, 16]	이름순
+/system/system.afs	14	66	[0, 144, 48, 16]	가격순
+/system/system.afs	14	66	[0, 160, 48, 16]	생산순
+/system/system.afs	14	66	[0, 176, 48, 16]	종류순
+/system/system.afs	14	66	[0, 192, 48, 16]	자금순
+/system/system.afs	14	66	[0, 208, 48, 16]	연료순
+/system/system.afs	14	66	[0, 224, 48, 16]	위험순
+/system/system.afs	14	66	[0, 240, 48, 16]	부대순
+/system/system.afs	14	71	[1, 1, 20, 31]	도로
+/system/system.afs	14	71	[23, 1, 20, 31]	다리
+/system/system.afs	14	71	[44, 1, 20, 31]	평지
+/system/system.afs	14	71	[66, 1, 20, 31]	사막
+/system/system.afs	14	71	[88, 1, 20, 31]	황무지
+/system/system.afs	14	71	[110, 1, 20, 31]	습지
+/system/system.afs	14	71	[131, 1, 20, 31]	숲
+/system/system.afs	14	71	[153, 1, 20, 31]	삼림
+/system/system.afs	14	71	[175, 1, 20, 31]	언덕
+/system/system.afs	14	71	[196, 1, 20, 31]	산
+/system/system.afs	14	71	[218, 1, 20, 31]	산악
+/system/system.afs	14	71	[240, 1, 20, 31]	하천
+/system/system.afs	14	71	[261, 1, 20, 31]	호수
+/system/system.afs	14	71	[283, 1, 20, 31]	여울
+/system/system.afs	14	71	[1, 34, 20, 31]	바다
+/system/system.afs	14	71	[23, 34, 20, 31]	심해
+/system/system.afs	14	71	[44, 34, 20, 31]	설원
+/system/system.afs	14	71	[66, 34, 20, 31]	눈숲
+/system/system.afs	14	71	[88, 34, 20, 31]	눈삼림
+/system/system.afs	14	71	[110, 34, 20, 31]	눈언덕
+/system/system.afs	14	71	[131, 34, 20, 31]	설산
+/system/system.afs	14	71	[153, 34, 20, 31]	눈산악
+/system/system.afs	14	71	[175, 34, 20, 31]	수도
+/system/system.afs	14	71	[196, 34, 20, 31]	도시
+/system/system.afs	14	71	[218, 34, 20, 31]	공장
+/system/system.afs	14	71	[240, 34, 20, 31]	공항
+/system/system.afs	14	71	[261, 34, 20, 31]	항구
+/system/system.afs	14	71	[283, 34, 20, 31]	정유소
+/system/system.afs	14	68	[2, 1, 20, 15]	함
+/system/system.afs	14	68	[2, 18, 20, 15]	V
+/system/system.afs	14	68	[2, 35, 20, 15]	헬
+/system/system.afs	14	68	[2, 52, 20, 15]	중
+/system/system.afs	14	68	[2, 69, 20, 15]	차
+/system/system.afs	14	68	[2, 86, 20, 15]	경
+/system/system.afs	14	68	[2, 104, 20, 15]	보
+/system/system.afs	14	68	[2, 121, 20, 15]	호
+/system/system.afs	14	68	[2, 138, 20, 15]	불
+/system/system.afs	14	69	[2, 1, 28, 15]	스
+/system/system.afs	14	69	[2, 18, 28, 15]	방
+/system/system.afs	14	69	[2, 35, 28, 15]	미
+/system/system.afs	14	69	[2, 52, 28, 15]	M
+/system/system.afs	14	69	[2, 69, 28, 15]	변
+/system/system.afs	14	69	[2, 86, 28, 15]	보
+/system/system.afs	14	69	[2, 103, 28, 15]	점전
+/system/system.afs	14	69	[2, 120, 28, 15]	점
+/system/system.afs	14	69	[2, 137, 28, 15]	재
+/system/system.afs	14	69	[2, 154, 28, 15]	공L
+/system/system.afs	14	69	[2, 171, 28, 15]	공M
+/system/system.afs	14	69	[2, 188, 28, 15]	공H
+/system/system.afs	14	69	[2, 205, 28, 15]	수
+/system/system.afs	14	69	[2, 222, 28, 15]	V
+/system/system.afs	14	69	[2, 239, 28, 15]	없음
+/system/system.afs	14	57	[0, 0, 116, 19]	항공(고/중공)
+/system/system.afs	14	57	[0, 19, 116, 19]	항공(저공)
+/system/system.afs	14	57	[0, 38, 116, 19]	항공(초저공)
+/system/system.afs	14	57	[0, 57, 116, 19]	헬기(중공)
+/system/system.afs	14	57	[0, 76, 116, 19]	헬기(저공)
+/system/system.afs	14	57	[0, 95, 116, 19]	헬기(초저공)
+/system/system.afs	14	57	[0, 114, 116, 19]	무한궤도A
+/system/system.afs	14	57	[0, 133, 116, 19]	무한궤도B
+/system/system.afs	14	57	[0, 152, 116, 19]	무한궤도C
+/system/system.afs	14	57	[0, 171, 116, 19]	무한궤도D
+/system/system.afs	14	57	[0, 190, 116, 19]	무한궤도E
+/system/system.afs	14	57	[0, 209, 116, 19]	차륜A
+/system/system.afs	14	57	[0, 228, 116, 19]	차륜B
+/system/system.afs	14	57	[0, 246, 116, 19]	차륜C
+/system/system.afs	14	57	[0, 265, 116, 19]	차륜D
+/system/system.afs	14	57	[0, 284, 116, 19]	차륜E
+/system/system.afs	14	57	[0, 303, 116, 19]	보병
+/system/system.afs	14	57	[0, 322, 116, 19]	함선A
+/system/system.afs	14	57	[0, 341, 116, 19]	함선B
+/system/system.afs	14	57	[0, 360, 116, 19]	상륙함A
+/system/system.afs	14	57	[0, 379, 116, 19]	상륙함B
+/system/system.afs	14	57	[0, 398, 116, 19]	잠수함A(부상)
+/system/system.afs	14	57	[0, 417, 116, 19]	잠수함B(부상)
+/system/system.afs	14	57	[0, 436, 116, 19]	잠수함A(잠항)
+/system/system.afs	14	57	[0, 455, 116, 19]	잠수함B(잠항)
+/system/system.afs	14	38	[1, 0, 30, 16]	중공
+/system/system.afs	14	39	[1, 0, 30, 16]	저공
+/system/system.afs	14	40	[1, 0, 30, 16]	지상
+/system/system.afs	14	41	[1, 0, 30, 16]	해상
+/system/system.afs	14	42	[1, 0, 30, 16]	해중
+/system/system.afs	14	43	[1, 0, 30, 16]	탑재
+/system/system.afs	14	78	[34, 4, 70, 19]	생산 결정
+/system/system.afs	14	78	[130, 4, 74, 19]	병기 상세
+/system/system.afs	14	78	[224, 4, 80, 19]	취소
+/system/system.afs	14	23	[163, 3, 28, 14]	공
+/system/system.afs	14	23	[194, 3, 28, 14]	폭격
+/system/system.afs	14	23	[225, 3, 28, 14]	요
+/system/system.afs	14	33	[5, 5, 83, 15]	플레이어
+/system/system.afs	14	33	[5, 29, 83, 15]	상태
+/system/system.afs	14	33	[5, 54, 83, 15]	자금
+/system/system.afs	14	33	[5, 80, 83, 15]	연료
+/system/system.afs	14	33	[5, 104, 83, 15]	도시 수
+/system/system.afs	14	33	[5, 129, 83, 15]	공장 수
+/system/system.afs	14	33	[5, 154, 83, 15]	공항 수
+/system/system.afs	14	33	[5, 179, 83, 15]	항구 수
+/system/system.afs	14	33	[5, 205, 83, 15]	정유소 수
+/system/system.afs	14	33	[5, 229, 83, 15]	수입
+/system/system.afs	14	33	[5, 255, 83, 15]	연료 생산
+/system/system.afs	14	33	[5, 280, 83, 15]	동맹
+/system/system.afs	17	4	[30, 107, 34, 18]	기종
+/system/system.afs	17	4	[455, 52, 57, 17]	화력
+/system/system.afs	17	4	[455, 70, 57, 17]	명중률
+/system/system.afs	17	4	[455, 88, 57, 17]	좌표
+/system/system.afs	17	4	[455, 106, 57, 17]	방어율
+/system/system.afs	17	6	[22, 8, 126, 26]	공격 부대
+/system/system.afs	17	6	[18, 42, 136, 28]	피공격 부대
+/system/system.afs	18	0	[40, 5, 48, 19]	이동
+/system/system.afs	18	0	[40, 35, 48, 19]	점령
+/system/system.afs	18	0	[40, 65, 48, 19]	공격
+/system/system.afs	18	0	[40, 95, 48, 19]	변형
+/system/system.afs	18	0	[40, 125, 48, 19]	착륙
+/system/system.afs	18	0	[40, 155, 48, 19]	착함
+/system/system.afs	18	0	[40, 185, 48, 19]	탑승
+/system/system.afs	18	0	[40, 215, 48, 19]	행군
+/system/system.afs	18	0	[40, 245, 48, 19]	방해
+/system/system.afs	18	0	[40, 275, 48, 19]	교체
+/system/system.afs	18	0	[40, 305, 48, 19]	발진
+/system/system.afs	18	0	[40, 335, 48, 19]	강하
+/system/system.afs	18	0	[40, 365, 48, 19]	보급
+/system/system.afs	18	0	[40, 395, 48, 19]	정보
+/system/system.afs	18	0	[40, 425, 48, 19]	색적
+/system/system.afs	18	0	[40, 455, 48, 19]	합류
+/system/system.afs	18	0	[40, 485, 48, 19]	해산
+/system/system.afs	18	1	[40, 5, 48, 19]	이동
+/system/system.afs	18	1	[40, 35, 48, 19]	점령
+/system/system.afs	18	1	[40, 65, 48, 19]	공격
+/system/system.afs	18	1	[40, 95, 48, 19]	변형
+/system/system.afs	18	1	[40, 125, 48, 19]	착륙
+/system/system.afs	18	1	[40, 155, 48, 19]	착함
+/system/system.afs	18	1	[40, 185, 48, 19]	탑승
+/system/system.afs	18	1	[40, 215, 48, 19]	행군
+/system/system.afs	18	1	[40, 245, 48, 19]	방해
+/system/system.afs	18	1	[40, 275, 48, 19]	교체
+/system/system.afs	18	1	[40, 305, 48, 19]	발진
+/system/system.afs	18	1	[40, 335, 48, 19]	강하
+/system/system.afs	18	1	[40, 365, 48, 19]	보급
+/system/system.afs	18	1	[40, 395, 48, 19]	정보
+/system/system.afs	18	1	[40, 425, 48, 19]	색적
+/system/system.afs	18	1	[40, 455, 48, 19]	합류
+/system/system.afs	18	1	[40, 485, 48, 19]	해산
+/system/system.afs	18	2	[40, 5, 48, 19]	이동
+/system/system.afs	18	2	[40, 35, 48, 19]	점령
+/system/system.afs	18	2	[40, 65, 48, 19]	공격
+/system/system.afs	18	2	[40, 95, 48, 19]	변형
+/system/system.afs	18	2	[40, 125, 48, 19]	착륙
+/system/system.afs	18	2	[40, 155, 48, 19]	착함
+/system/system.afs	18	2	[40, 185, 48, 19]	탑승
+/system/system.afs	18	2	[40, 215, 48, 19]	행군
+/system/system.afs	18	2	[40, 245, 48, 19]	방해
+/system/system.afs	18	2	[40, 275, 48, 19]	교체
+/system/system.afs	18	2	[40, 305, 48, 19]	발진
+/system/system.afs	18	2	[40, 335, 48, 19]	강하
+/system/system.afs	18	2	[40, 365, 48, 19]	보급
+/system/system.afs	18	2	[40, 395, 48, 19]	정보
+/system/system.afs	18	2	[40, 425, 48, 19]	색적
+/system/system.afs	18	2	[40, 455, 48, 19]	합류
+/system/system.afs	18	2	[40, 485, 48, 19]	해산
+/system/system.afs	18	3	[12, 5, 48, 19]	전체
+/system/system.afs	18	3	[12, 35, 48, 19]	고공
+/system/system.afs	18	3	[12, 65, 48, 19]	중공
+/system/system.afs	18	3	[12, 95, 48, 19]	저공
+/system/system.afs	18	3	[12, 125, 48, 19]	지상
+/system/system.afs	18	3	[12, 155, 48, 19]	해상
+/system/system.afs	18	3	[12, 185, 48, 19]	해중
+/system/system.afs	18	3	[12, 215, 48, 19]	전체
+/system/system.afs	18	3	[12, 245, 48, 19]	고공
+/system/system.afs	18	3	[12, 275, 48, 19]	중공
+/system/system.afs	18	3	[12, 305, 48, 19]	저공
+/system/system.afs	18	3	[12, 335, 48, 19]	지상
+/system/system.afs	18	3	[12, 365, 48, 19]	해상
+/system/system.afs	18	3	[12, 395, 48, 19]	해중
+/system/system.afs	18	4	[10, 5, 80, 19]	행군 실행
+/system/system.afs	18	4	[10, 35, 80, 19]	목적지 변경
+/system/system.afs	18	4	[10, 65, 80, 19]	설정 해제
+/system/system.afs	18	4	[10, 95, 80, 19]	행군 실행
+/system/system.afs	18	4	[10, 125, 80, 19]	목적지 변경
+/system/system.afs	18	4	[10, 155, 80, 19]	설정 해제
+/system/system.afs	18	4	[40, 185, 42, 19]	계층
+/system/system.afs	18	4	[10, 215, 80, 19]	목적지 설정
+/system/system.afs	18	4	[40, 245, 42, 19]	생산
+/system/system.afs	18	4	[40, 275, 42, 19]	배치
+/system/system.afs	18	4	[40, 305, 42, 19]	생산
+/system/system.afs	18	4	[40, 335, 42, 19]	배치
+/system/system.afs	18	4	[40, 365, 42, 19]	폭격
+/system/system.afs	18	4	[40, 395, 42, 19]	수리
+/system/system.afs	18	5	[38, 4, 48, 22]	폭격
+/system/system.afs	18	5	[38, 33, 48, 22]	수리
+/system/system.afs	18	5	[134, 4, 48, 22]	폭격
+/system/system.afs	18	5	[134, 33, 48, 22]	수리
+/system/system.afs	21	2	[21, 15, 104, 23]	작전 지령서
+/system/system.afs	21	5	[34, 17, 84, 24]	승리 조건
+/system/system.afs	23	0	[70, 112, 116, 24]	시나리오 선택
+/system/tutorial.afs	0	0	[87, 116, 36, 18]	중단
+/system/tutorial.afs	0	0	[21, 160, 110, 18]	해 보자
+/system/tutorial.afs	0	0	[21, 179, 110, 18]	다음으로
+/system/tutorial.afs	0	0	[21, 198, 110, 18]	메뉴로 돌아가기

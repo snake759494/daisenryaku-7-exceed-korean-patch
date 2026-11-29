@@ -1,0 +1,11 @@
+{
+ "roundtrip": "original ISO + xdelta == [KR] ISO (cmp identical)",
+ "translation_check": "check_out.py batches 00-19: 0 errors (byte limits, format specifiers, allowed characters)",
+ "translation_units": {"elf": 878, "names": 980, "paragraphs": 351},
+ "vfs_text_sites": 2257, "vfs_text_overflow": 0,
+ "elf": {"inplace": 851, "window_moved": 43, "segment_moved": 18, "truncated": 0, "segment_va": "0x52A000", "heap_start": "0x52B200"},
+ "font": {"hangul": 860, "kept": 392, "total": 1252, "max": 1808},
+ "images": {"dumped": 517, "patched": 173, "labels": 987},
+ "pcsx2_checked": ["title", "mission/campaign/free play start", "briefing", "map HUD", "commands", "lists", "unit detail", "production", "real fight battle", "enemy turn", "mission/campaign failure", "save dialogs", "options", "map editor", "tutorial"],
+ "not_checked": ["result/evaluation after normal victory", "campaign ending", "real PS2 hardware"]
+}

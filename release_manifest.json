@@ -1,0 +1,17 @@
+{
+ "version": "v1.0",
+ "date": "2026-11-29",
+ "game": "Daisenryaku VII - Exceed (Japan) / SLPS-25464 / PS2",
+ "asset": "Daisenryaku_VII_Exceed_KO_v1.0.xdelta",
+ "asset_size": 1530040,
+ "asset_sha256": "e1b374c1dad5c93cdf74b6bffe96f24ddab391da83a7028468bc112ab79ab0c4",
+ "xdelta_options": "xdelta3 3.1.0, -e -0 -S none (no compression, no secondary compression)",
+ "source_iso_size": 1349517312,
+ "source_iso_md5": "cecb94960f0585da2a0f73b43768d942",
+ "source_iso_sha1": "90acc30278e8553bc0a806140713a9fc84968e59",
+ "source_iso_sha256": "207ebb00b16d80eb4c87e97195fcba5f0c31acc2f36f6cede0e971cb59326709",
+ "output_iso_size": 1349517312,
+ "output_iso_md5": "461e9b89771cdb825bf5f20c1159f279",
+ "output_iso_sha1": "083244698a724c8152049b9dcd36f1d7f1bd1d6c",
+ "output_iso_sha256": "72d7d2a83e227a7a39d9d267b3dd07f6ef32365e555d720591191e0e9eb5823f"
+}

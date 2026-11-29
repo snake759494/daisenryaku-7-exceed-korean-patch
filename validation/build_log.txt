@@ -1,0 +1,3 @@
+HWTITLE /map/d7map113.mpx
+HWTITLE /scenario/01-01.mpx
+elf stats {'inplace': 851, 'seg': 18, 'win': 43, 'trunc': 0}
