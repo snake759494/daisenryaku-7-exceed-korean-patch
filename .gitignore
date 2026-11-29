@@ -45,3 +45,5 @@ work/vfs/
 work/afsx/
 tmpimg/
 work/tmpimg/
+
+!docs/images/*.jpg
