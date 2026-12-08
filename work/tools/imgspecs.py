@@ -65,7 +65,7 @@ add('/system/system.afs', 14, 21, [
     dict(box=[436, 298, 34, 20], text='표시', size=15, bold=1, extend=3),
 ] + tabs(305))
 
-# ---- 지형명 아틀라스 (system.afs#12 img18) 3열, 행 간격 약 17.15px
+# ---- 지형명 아틀라스 (system.afs#12 img18) 3열, 행 간격 17px
 T18 = [['빈칸', '평지', '사막', '황무지', '습지', '숲', '삼림', '언덕', '산', '산악', '다리', '호수', '여울', '바다', '심해', '설원', '눈숲', '눈삼림', '눈언덕', '설산', '눈산악'],
        ['하천', '다리', '다리'] + ['빈칸'] * 8 + ['중립 수도', '중립 도시', '중립 공장', '중립 공항', '중립 항구', '중립 정유소', '청 수도', '청 도시', '청 공장', '청 공항'],
        ['청 항구', '청 정유소', '적 수도', '적 도시', '적 공장', '적 공항', '적 항구', '적 정유소', '녹 수도', '녹 도시', '녹 공장', '녹 공항', '녹 항구', '녹 정유소',
@@ -73,8 +73,8 @@ T18 = [['빈칸', '평지', '사막', '황무지', '습지', '숲', '삼림', '�
 ops = []
 for c, col in enumerate(T18):
     for i, t in enumerate(col):
-        y = round(i * 17.15)
-        ops.append(dict(box=[c * 69 + 1, y, 67, 17], text=t, size=14, bold=1, fg=[225, 225, 225], ol=[40, 40, 40], bg='clear'))
+        y = 2 + 17 * i  # 실측: 글자 행은 2+17i ~ 17+17i, 18+17i 는 투명 구분선
+        ops.append(dict(box=[c * 69 + 1, y, 67, 16], text=t, size=14, bold=1, fg=[225, 225, 225], ol=[40, 40, 40], bg='clear'))
 add('/system/system.afs', 12, 18, ops)
 
 # ---- 맵 HUD (system.afs#12)
@@ -145,7 +145,7 @@ add('/system/system.afs', 3, 44, [dict(box=[0, 0, 48, 22], text='승패:', size=
                                   dict(box=[120, 0, 28, 22], text='패', size=16, bold=1, bg='clear', **BL)])
 add('/system/system.afs', 3, 48, rows(152, ['컴퓨터 레벨', '전투 애니메이션']))
 add('/system/system.afs', 3, 49, rows(120, ['반격 무기 선택', '보급/보충 방법', '진동 기능', '버튼 확장 기능'], size=15))
-add('/system/system.afs', 3, 50, rows(120, [None, '리얼 파이트', '매번 묻기'], sty=OR))
+add('/system/system.afs', 3, 50, rows(120, [None, '리얼 파이트', '매번 묻기'], h=21, sty=OR))
 add('/system/system.afs', 3, 51, [dict(box=[0, 1, 120, 12], text='"PlayStation 2" 전용', size=11, bold=1, align='l', bg='clear'),
                                   dict(box=[0, 13, 120, 12], text='메모리 카드(8MB)', size=11, bold=1, align='l', bg='clear')])
 add('/system/system.afs', 3, 52, rows(116, ['최단 턴 수:', '생산수/전멸수'], per=24))
@@ -190,7 +190,7 @@ add('/system/system.afs', 14, 65, [lab(0, 1, 48, 17, '가격:'), lab(63, 1, 66, 
                                    lab(0, 37, 48, 17, '이동력:'), lab(63, 37, 66, 17, '탑승:'), lab(63, 55, 66, 17, '내구도:')])
 add('/system/system.afs', 14, 72, [lab(0, 1, 48, 17, '가격'), lab(50, 1, 80, 17, '병종:'), lab(0, 18, 48, 17, '편성수'), lab(50, 18, 82, 17, '통상 이동력'),
                                    lab(0, 35, 48, 17, '내구도'), lab(50, 35, 82, 17, '고속 이동력'), lab(0, 52, 48, 16, '연료'), lab(50, 52, 82, 16, 'ECM 회피력')])
-add('/system/system.afs', 14, 75, [lab(0, 1, 72, 17, '현존 부대'), lab(0, 18, 72, 17, '보존 부대')])
+add('/system/system.afs', 14, 75, [lab(0, 1, 72, 15, '현존 부대', 13, valign='m'), lab(0, 17, 72, 15, '보존 부대', 13, valign='m')])
 add('/system/system.afs', 14, 64, [lab(0, 16 * i, 64, 16, t, 12) for i, t in enumerate(['시설', '자금', '연료', '위험도', '주둔 부대'])])
 
 # ---- 전투 화면 패널 (system.afs#17), 폭격/수리 (#18 img5)
@@ -279,9 +279,9 @@ add('/system/setting.afs', 0, 3, rows(72, ['수평', '수직'], sty=dict(fg=[210
 add('/system/setting.afs', 0, 10, [dict(box=[24, 1 + 21 * i, 156, 20], text=t, size=16, bold=1, align='l', bg='clear', fg=[216, 197, 156], ol=[66, 45, 75]) for i, t in enumerate(
     ['사운드 모드', 'MUSIC 볼륨', 'SE 볼륨', '사운드 테스트', '버튼 설정', '진동', '감마값', '밝기', '콘트라스트', '위치'])])
 add('/system/tutorial.afs', 0, 0, [dict(box=[87, 116, 36, 18], text='중단', size=15, bold=1, bg='clear'),
-    dict(box=[21, 160, 110, 18], text='해 보자', size=15, bold=1, align='l', bg='clear'),
-    dict(box=[21, 179, 110, 18], text='다음으로', size=15, bold=1, align='l', bg='clear'),
-    dict(box=[21, 198, 110, 18], text='메뉴로 돌아가기', size=15, bold=1, align='l', bg='clear')])
+    dict(box=[21, 161, 110, 16], text='해 보자', size=15, bold=1, align='l', bg='clear'),
+    dict(box=[21, 180, 110, 16], text='다음으로', size=15, bold=1, align='l', bg='clear'),
+    dict(box=[21, 199, 110, 16], text='메뉴로 돌아가기', size=15, bold=1, align='l', bg='clear')])
 
 # ---- 지형 타일 라벨(#14 img13), 진영 상황 버튼(#14 img33), 정렬 라벨(#14 img63/66)
 R1 = ['도로', '다리', '평지', '사막', '황무지', '습지', '숲', '삼림', '언덕', '산', '산악', '하천', '호수', '여울']
@@ -440,7 +440,6 @@ for _sp in SPECS[('/system/system.afs', 14)]:
 _ink(('/system/system.afs', 14), 33, [(29, 19, 0)], fg=[29, 19, 0], tol=2500)
 _ink(('/system/system.afs', 14), 23, [(142, 204, 157)], fg=[142, 204, 157], tol=3000)
 _ink(('/system/system.afs', 14), 1, [(214, 214, 214)], fg=[214, 214, 214], tol=4000)
-_ink(('/system/tutorial.afs', 0), 0, [(214, 214, 214)], fg=[214, 214, 214], tol=4000)
 SPECS[('/system/system.afs', 14)] = [sp for sp in SPECS[('/system/system.afs', 14)] if sp['img'] != 23]
 add('/system/system.afs', 14, 23, [dict(box=[x, 3, 28, 14], text=t, bold=1, fg=[142, 204, 157], bg=[57, 57, 56], fit=False, size=12)
                                    for x, t in ((163, '공'), (194, '폭격'), (225, '요'))])

@@ -1,10 +1,10 @@
 # 대전략 VII 익시드 PS2 한글패치
 
-PS2 일본판 **大戦略VII エクシード (SLPS-25464)**용 비공식 한국어 패치입니다. 실행파일의 메뉴·시스템·튜토리얼 문자열, 병기·지형·이동 타입 데이터, 맵·미션·캠페인 설명문과 작전 지령서, 메뉴·버튼·일람표 등 UI 이미지 173장을 한국어로 표시하도록 글꼴과 데이터를 수정했습니다. 현재 배포판은 **v1.0 (2026-11-29)**입니다.
+PS2 일본판 **大戦略VII エクシード (SLPS-25464)**용 비공식 한국어 패치입니다. 실행파일의 메뉴·시스템·튜토리얼 문자열, 병기·지형·이동 타입 데이터, 맵·미션·캠페인 설명문과 작전 지령서, 메뉴·버튼·일람표 등 UI 이미지 173장을 한국어로 표시하도록 글꼴과 데이터를 수정했습니다. 현재 배포판은 **v1.1 (2026-12-08)**입니다.
 
 [패치 다운로드](https://github.com/snake759494/daisenryaku-7-exceed-korean-patch/releases/latest) · [기술 설명](docs/TECHNICAL.md) · [재빌드](docs/BUILD.md) · [변경 기록](CHANGELOG.md) · [권리 안내](RIGHTS.md)
 
-릴리즈 첨부 파일은 **Daisenryaku_VII_Exceed_KO_v1.0.xdelta 하나**입니다. 저장소에는 제작 소스·번역·검증 자료를 공개합니다. 원본 및 완성 ISO, 추출한 실행파일·아카이브·이미지, 글꼴 파일, 외부 실행 파일은 포함하지 않습니다. GitHub 가 자동 생성하는 Source code ZIP/TAR 는 저장소 소스의 압축본이며 게임 파일이 아닙니다.
+릴리즈 첨부 파일은 **Daisenryaku_VII_Exceed_KO_v1.1.xdelta 하나**입니다. 저장소에는 제작 소스·번역·검증 자료를 공개합니다. 원본 및 완성 ISO, 추출한 실행파일·아카이브·이미지, 글꼴 파일, 외부 실행 파일은 포함하지 않습니다. GitHub 가 자동 생성하는 Source code ZIP/TAR 는 저장소 소스의 압축본이며 게임 파일이 아닙니다.
 
 ## 게임 소개 및 대상 버전
 
@@ -21,10 +21,10 @@ PS2 일본판 **大戦略VII エクシード (SLPS-25464)**용 비공식 한국�
 | 원본 크기 | 1,349,517,312 바이트 |
 | **원본 MD5** | `cecb94960f0585da2a0f73b43768d942` |
 | 원본 SHA-256 | `207ebb00b16d80eb4c87e97195fcba5f0c31acc2f36f6cede0e971cb59326709` |
-| xdelta 파일 크기 | 1,530,040 바이트 |
-| xdelta SHA-256 | `e1b374c1dad5c93cdf74b6bffe96f24ddab391da83a7028468bc112ab79ab0c4` |
+| xdelta 파일 크기 | 1,527,831 바이트 |
+| xdelta SHA-256 | `f15ea1d44b27813a8f87aa8b4181074c3a50229d301f33e922db7d79ae142e26` |
 | 적용 결과 ISO 크기 | 1,349,517,312 바이트 (원본과 같음) |
-| 적용 결과 ISO SHA-256 | `72d7d2a83e227a7a39d9d267b3dd07f6ef32365e555d720591191e0e9eb5823f` |
+| 적용 결과 ISO SHA-256 | `2a20df184a2f151d72a218277057e15e65a999500b261131c04444ec5a464da2` |
 
 원본 게임 파일은 사용자가 별도로 준비해야 합니다. 다른 패치가 적용된 ISO 에 덧씌우지 말고 항상 위 원본에 적용하세요.
 
@@ -41,10 +41,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\Daisenryaku VII - Exceed (Japan).
 
 ### xdelta UI 사용
 
-1. 릴리즈에서 `Daisenryaku_VII_Exceed_KO_v1.0.xdelta` 를 받습니다.
+1. 릴리즈에서 `Daisenryaku_VII_Exceed_KO_v1.1.xdelta` 를 받습니다.
 2. xdelta3 패치를 지원하는 도구의 **Apply Patch** 기능을 엽니다.
 3. **Patch** 에 xdelta 파일, **Source File** 에 해시가 일치하는 원본 ISO 를 선택합니다.
-4. **Output File** 에 원본과 다른 새 파일명, 예를 들어 `Daisenryaku VII - Exceed (Korean v1.0).iso` 를 지정합니다.
+4. **Output File** 에 원본과 다른 새 파일명, 예를 들어 `Daisenryaku VII - Exceed (Korean v1.1).iso` 를 지정합니다.
 5. 적용 완료 후 결과 ISO 의 SHA-256 을 위 표와 비교합니다.
 
 xdelta 는 2차 압축 없이 만들었습니다. 외부 도구 실행 파일은 이 릴리즈에 포함하지 않습니다. xdelta 자체의 소스와 배포 안내는 [공식 프로젝트](https://github.com/jmacd/xdelta)를 참고하세요.
@@ -52,14 +52,14 @@ xdelta 는 2차 압축 없이 만들었습니다. 외부 도구 실행 파일은
 ### 명령줄 사용
 
 ```powershell
-.\xdelta3.exe -d -s '.\Daisenryaku VII - Exceed (Japan).iso' '.\Daisenryaku_VII_Exceed_KO_v1.0.xdelta' '.\Daisenryaku VII - Exceed (Korean v1.0).iso'
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Daisenryaku VII - Exceed (Korean v1.0).iso'
+.\xdelta3.exe -d -s '.\Daisenryaku VII - Exceed (Japan).iso' '.\Daisenryaku_VII_Exceed_KO_v1.1.xdelta' '.\Daisenryaku VII - Exceed (Korean v1.1).iso'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Daisenryaku VII - Exceed (Korean v1.1).iso'
 ```
 
 원본·패치·결과의 해시를 자동 검사하는 자체 도구도 제공합니다. Python 3 과 xdelta3 실행 파일을 준비한 뒤 저장소 루트에서 다음처럼 사용합니다.
 
 ```powershell
-python tools/apply_release.py --xdelta '.\xdelta3.exe' --source '.\Daisenryaku VII - Exceed (Japan).iso' --patch '.\Daisenryaku_VII_Exceed_KO_v1.0.xdelta' --output '.\Daisenryaku VII - Exceed (Korean v1.0).iso'
+python tools/apply_release.py --xdelta '.\xdelta3.exe' --source '.\Daisenryaku VII - Exceed (Japan).iso' --patch '.\Daisenryaku_VII_Exceed_KO_v1.1.xdelta' --output '.\Daisenryaku VII - Exceed (Korean v1.1).iso'
 ```
 
 이 도구는 기존 출력 파일을 덮어쓰지 않습니다. 패치 적용 실패나 결과 해시 불일치 시 성공으로 처리하지 않습니다.
